@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BELLUM — Beginner&apos;s Guide v1.00</title>
+  <meta name="description" content="Official Bellum Beginner's Guide. A quick start for early access players. Maintained by Astarte Industries.">
+  <link rel="icon" type="image/png" href="assets/img/brand/icon.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/css/bellum.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+
+<div class="classification top">
+  <span class="cls-bar"></span>
+  <span class="cls-text">RESTRICTED &mdash; TRAINING USE ONLY &mdash; ASTARTE INDUSTRIES</span>
+  <span class="cls-bar"></span>
+</div>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="masthead-mark">
+      <img src="assets/img/brand/icon-w.png" alt="Bellum mark" class="masthead-icon">
+      <div class="masthead-titles">
+        <div class="masthead-eyebrow">ASTARTE INDUSTRIES &middot; FIELD MANUAL FM&ndash;01</div>
+        <h1 class="masthead-title">BELLUM <span>BEGINNER&rsquo;S GUIDE</span></h1>
+        <div class="masthead-meta">v1.00 &middot; 2026-04-08 &middot; 13 CHAPTERS &middot; 73 PARAGRAPHS</div>
+      </div>
+    </div>
+    <div class="masthead-controls">
+      <div class="reading-progress" aria-label="Reading progress"><div class="rp-bar"></div><div class="rp-text">CH <span id="rp-cur">01</span>/13</div></div>
+      <button class="ctrl-btn" id="mode-toggle" aria-pressed="false" title="Toggle paper mode (P)"><span class="ctrl-glyph">▣</span> PAPER</button>
+      <button class="ctrl-btn" id="help-toggle" aria-pressed="false" title="Keyboard shortcuts (?)"><span class="ctrl-glyph">?</span> KEYS</button>
+      <button class="ctrl-btn print" id="print-btn" title="Print"><span class="ctrl-glyph">⎙</span> PRINT</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Chapter navigation">
+    <div class="toc-head">— CHAPTERS ———</div>
+    <ol class="toc-list">
+      <li><a href="#ch-1" data-jump="1"><span class="nav-num">01</span><span class="nav-name">INTRODUCTION</span></a></li>
+<li><a href="#ch-2" data-jump="2"><span class="nav-num">02</span><span class="nav-name">INSTALL</span></a></li>
+<li><a href="#ch-3" data-jump="3"><span class="nav-num">03</span><span class="nav-name">JOIN SERVER</span></a></li>
+<li><a href="#ch-4" data-jump="4"><span class="nav-num">04</span><span class="nav-name">DEPLOYMENT</span></a></li>
+<li><a href="#ch-5" data-jump="5"><span class="nav-num">05</span><span class="nav-name">ROLES</span></a></li>
+<li><a href="#ch-6" data-jump="6"><span class="nav-num">06</span><span class="nav-name">CONTROLS</span></a></li>
+<li><a href="#ch-7" data-jump="7"><span class="nav-num">07</span><span class="nav-name">WATCH / B-TAK</span></a></li>
+<li><a href="#ch-8" data-jump="8"><span class="nav-num">08</span><span class="nav-name">COMMS</span></a></li>
+<li><a href="#ch-9" data-jump="9"><span class="nav-num">09</span><span class="nav-name">MEDICAL</span></a></li>
+<li><a href="#ch-10" data-jump="10"><span class="nav-num">10</span><span class="nav-name">SPAWN</span></a></li>
+<li><a href="#ch-11" data-jump="11"><span class="nav-num">11</span><span class="nav-name">ATTRITION</span></a></li>
+<li><a href="#ch-12" data-jump="12"><span class="nav-num">12</span><span class="nav-name">EXPLOITATION</span></a></li>
+<li><a href="#ch-13" data-jump="13"><span class="nav-num">13</span><span class="nav-name">TIPS</span></a></li>
+    </ol>
+    <div class="toc-foot">
+      <div class="toc-foot-line">PUBLISHED</div>
+      <div class="toc-foot-val">08 APR 2026</div>
+      <div class="toc-foot-line">CLASSIFICATION</div>
+      <div class="toc-foot-val">RESTRICTED</div>
+      <div class="toc-foot-line">DOCUMENT</div>
+      <div class="toc-foot-val">FM-01 v1.00</div>
+    </div>
+  </nav>
+
+  <main class="content">
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background-image:url('assets/img/keyart/hero-sunset.webp')"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-inner">
+        <div class="hero-eyebrow">FIELD MANUAL FM&ndash;01 &middot; ASTARTE INDUSTRIES</div>
+        <h2 class="hero-title">BEGINNER&rsquo;S<br>GUIDE</h2>
+        <div class="hero-sub">A QUICK&ndash;START GUIDE FOR EARLY ACCESS BELLUM PLAYERS</div>
+        <div class="hero-meta-bar">
+          <div><span>VERSION</span><strong>v1.00</strong></div>
+          <div><span>ISSUED</span><strong>08 APR 2026</strong></div>
+          <div><span>CHAPTERS</span><strong>13</strong></div>
+          <div><span>PARAGRAPHS</span><strong>73</strong></div>
+        </div>
+        <div class="hero-cta">
+          <a href="#ch-1" class="hero-link">BEGIN BRIEFING <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-corner tl"></div>
+      <div class="hero-corner tr"></div>
+      <div class="hero-corner bl"></div>
+      <div class="hero-corner br"></div>
+    </section>
+
+    <section class="disclaimer" id="disclaimer">
+      <div class="disc-head">— DISCLAIMER ———————————————</div>
+      <p>The information and procedures in this document are intended <strong>solely for the video game Bellum</strong> and are not meant for real-world medical or tactical use. This guide is designed to be read from start to end, providing new players to the genre with a structured walkthrough of the core systems, mechanics, and concepts needed to understand and enjoy Bellum.</p>
+      <p>Bellum is under active development, and portions of this guide may evolve as the game continues to develop. Future revisions will reflect system updates, balance changes, and community feedback.</p>
+      <div class="disc-head">— FOREWORD ————————————————</div>
+      <p class="welcome">Welcome to Bellum.</p>
+      <p>This guide serves as an introduction for new players beginning their journey in Bellum. It outlines the core mechanics, gameplay principles, and the key differences that set Bellum apart from traditional first-person shooters.</p>
+      <p>Unlike most FPS titles, Bellum values <strong>deliberation over speed</strong>, <strong>cohesion over individualism</strong>, and <strong>consequence over convenience</strong>. Every system &mdash; from medical treatment to communication and platoon organization &mdash; is designed to reinforce coordination, teamwork, and situational awareness. Success is not defined by individual performance, but by how effectively your element operates as a unified force under pressure.</p>
+      <p>Bellum is more than a game &mdash; it is a collaborative effort between developers, veterans, and players who share a passion for pushing tactical gaming to its limits. It stands as an ongoing pursuit of authenticity, immersion, and meaningful combat experiences. We sincerely thank you for being a part of that journey.</p>
+      <div class="disc-sig">— THE ASTARTE INDUSTRIES DEVELOPMENT TEAM</div>
+    </section>
+
+<section class="chapter" id="ch-1" data-chapter="1">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">01</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 01 ———</div>
+      <h2 class="chapter-title">INTRODUCTION</h2>
+      <div class="chapter-subtitle">What is Bellum?</div>
+    </div>
+    <div class="chapter-stamp">PARA <span>4</span></div>
+  </header>
+  <div class="chapter-body two-col">
+    <div class="col-main">
+      <h3 class="sub">What is Bellum?</h3>
+      <p class="para"><span class="para-num">1-1</span><span class="para-body">Bellum is a tactical first-person shooter that places a strong emphasis on communication and player-driven teamwork. Set amid a fictional near-future conflict across Africa, it places players in the midst of intense operations between conventional and unconventional light infantry forces. Featuring factions such as the American Ranger Regiment, the Russian SATYR PMC, and the al-Zalaam guerrilla forces, Bellum offers players a range of distinct combat styles and engagement tempos.</span></p>
+      <p class="para"><span class="para-num">1-2</span><span class="para-body">Unlike arcade-style shooters, Bellum does not reward reflex alone. It encourages positioning, teamwork, and coordination. Every decision carries weight, from how you maneuver and engage the enemy to how you approach each firefight as part of a team. Bellum is designed to provide the freedom and fidelity for players to apply authentic tactics, while preserving depth and complexity across game systems. The goal is to emphasize realism not as an obstacle, but as an opportunity for creativity and skill expression.</span></p>
+      <h3 class="sub">What to Expect</h3>
+      <p class="para"><span class="para-num">1-3</span><span class="para-body">Players entering Bellum for the first time should expect a challenging learning curve. Situations can be fast-paced, communication channels might seem overwhelming, and identifying friend from foe takes practice. The battlefield is intentionally complex and players must rely on coordination and communication to make effective decisions. Every playable role serves a specific purpose with unique capabilities and responsibilities. Effective players focus on mastering both their role-specific capabilities and core soldiering skills, rather than relying on gamified mechanics.</span></p>
+      <p class="para"><span class="para-num">1-4</span><span class="para-body">The fog of war is a constant presence within the area of operations, requiring players to maintain awareness and cohesion with friendly elements. Firefights can erupt with little warning, often overwhelming those who are unprepared or inattentive. Even as engagements unfold, players will often have difficulty identifying the precise source of incoming fire or visually see the enemy. This is part of Bellum’s authentic design. In these moments, the element’s formation and level of preparation will heavily influence the outcome. Teams that maintain spacing, positioning, and awareness are far more likely to regain control of the situation than those caught disorganized or exposed.</span></p>
+    </div>
+    <aside class="col-aside">
+      <div class="briefing-card">
+        <div class="briefing-card-head">— THE BRIEFING —</div>
+        <ul class="briefing-list">
+          <li>Tactical FPS &mdash; near-future Africa</li>
+          <li>Conventional vs Unconventional infantry</li>
+          <li>Three factions: Rangers · SATYR · al-Zalaam</li>
+          <li>Rewards positioning, teamwork, communication</li>
+          <li>Fog of war is permanent &mdash; not a feature toggle</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="chapter" id="ch-2" data-chapter="2">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">02</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 02 ———</div>
+      <h2 class="chapter-title">ACCOUNT &amp; INSTALLATION</h2>
+      <div class="chapter-subtitle">The Astarte Launcher</div>
+    </div>
+    <div class="chapter-stamp">PARA <span>5</span></div>
+  </header>
+  <div class="chapter-body">
+    <p class="para"><span class="para-num">2-1</span><span class="para-body">After downloading and installing your launcher you will be prompted to create an account or login. Assuming you have never created an Astarte account before, simply click Create Account. You will be able to recover, change your password, email, and display name later. Game keys are sent to the email used when purchased. If you cannot find your game key, reach out to Astarte Support via email at support@astarte.industries or Discord https://discord.gg/playbellum.</span></p>
+<p class="para"><span class="para-num">2-2</span><span class="para-body">After successfully creating your account you will be directed to install Bellum. Here you can install Bellum (1), view the server browser (2), or edit your account (3). When installing Bellum please ensure to do so on your fastest drive possible, NVME SSD &gt; Standard SSD &gt; HDD, as drive speed can affect performance.</span></p>
+<p class="para"><span class="para-num">2-3</span><span class="para-body">Now that you have Bellum installed we highly recommend launching the game and visiting the settings menu. The Gameplay Settings section features many contextual UI elements that players can either enable or disable depending on their experience level. Bellum is designed to be played with as little HUD as possible for the most immersive experience. We highly recommend taking the time to tweak these settings to your liking.</span></p>
+<p class="para"><span class="para-num">2-4</span><span class="para-body">In the Video Settings section we recommend playing in Fullscreen mode for the best performance and to avoid using the Epic preset unless you have an extremely powerful computer. The next most impactful change to make in this settings page is to enable either TSR or DLSS in the upscaler settings. We have found that this significantly reduces the amount of ghosting players may experience. Please note that further improvements and work is still planned for optimization and visual fidelity.</span></p>
+<p class="para"><span class="para-num">2-5</span><span class="para-body">In the Audio Settings section, please ensure that the correct microphone is selected. Please note that VOIP in Bellum is normalized automatically by the game. Local voice volume is managed by this automatic normalization, meaning that there are indeed times where voices will be drowned out by the chaos of firefights. In this section you will also find additional squad and command radio settings to include volumes and ear panning.</span></p>
+    <div class="callout signal">
+      <div class="callout-label">DOWNLOAD</div>
+      <code class="callout-code">https://astarte.launcher.link/download</code>
+    </div>
+    <div class="callout warn">
+      <div class="callout-label">INSTALL DRIVE</div>
+      <p>Install on your fastest drive available. <strong>NVMe SSD &gt; SATA SSD &gt; HDD</strong> &mdash; drive speed materially affects in-game performance.</p>
+    </div>
+    <div class="screenshot-grid">
+      <figure class="shot"><img src="assets/img/pdf/p07_1.webp" loading="lazy" alt="Astarte launcher login"><figcaption>FIG 2-1 — Launcher Login</figcaption></figure>
+      <figure class="shot"><img src="assets/img/pdf/p08_1.webp" loading="lazy" alt="Install Bellum"><figcaption>FIG 2-2 — Install</figcaption></figure>
+      <figure class="shot"><img src="assets/img/pdf/p09_1.webp" loading="lazy" alt="Gameplay settings"><figcaption>FIG 2-3 — Gameplay Settings</figcaption></figure>
+      <figure class="shot"><img src="assets/img/pdf/p10_1.webp" loading="lazy" alt="Video settings"><figcaption>FIG 2-4 — Video Settings</figcaption></figure>
+      <figure class="shot"><img src="assets/img/pdf/p10_2.webp" loading="lazy" alt="Audio settings"><figcaption>FIG 2-5 — Audio Settings</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-3" data-chapter="3">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">03</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 03 ———</div>
+      <h2 class="chapter-title">JOINING A SERVER</h2>
+      <div class="chapter-subtitle">Server Browsers</div>
+    </div>
+    <div class="chapter-stamp">PARA <span>2</span></div>
+  </header>
+  <div class="chapter-body two-col">
+    <div class="col-main">
+      <h3 class="sub">Launcher Server Browser</h3>
+      <p class="para"><span class="para-num">3-1</span><span class="para-body">The Astarte Industries launcher allows players to join servers directly from the application. Simply select the server you wish to join and click Join Server Queue. Note that players can attempt to join 3 servers simultaneously, joining the first server with room. The game application will automatically launch and join the server.</span></p>
+      <h3 class="sub">In-Game Server Browser</h3>
+      <p class="para"><span class="para-num">3-2</span><span class="para-body">Players can also launch their game manually from the Game screen of the launcher and browse servers while in-game.</span></p>
+      <div class="callout">
+        <div class="callout-label">QUEUE TIP</div>
+        <p>Players may queue for up to <strong>3 servers simultaneously</strong> &mdash; the first to open a slot wins.</p>
+      </div>
+    </div>
+    <aside class="col-aside">
+      <figure class="shot"><img src="assets/img/pdf/p11_1.webp" loading="lazy" alt="Launcher server browser"><figcaption>FIG 3-1</figcaption></figure>
+      <figure class="shot"><img src="assets/img/pdf/p12_1.webp" loading="lazy" alt="In-game server browser"><figcaption>FIG 3-2</figcaption></figure>
+    </aside>
+  </div>
+</section>
+
+<section class="chapter" id="ch-4" data-chapter="4">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">04</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 04 ———</div>
+      <h2 class="chapter-title">THE DEPLOYMENT MENU</h2>
+      <div class="chapter-subtitle">Squad, Role &amp; Spawn Selection</div>
+    </div>
+    <div class="chapter-stamp">PARA <span>3</span></div>
+  </header>
+  <div class="chapter-body">
+    <h3 class="sub">Anatomy of the Deployment Menu</h3>
+    <p class="para"><span class="para-num">4-1</span><span class="para-body">The Deployment Menu is where players select their squad/role (1.), and spawn location (2.). From this screen players can also see the current tactical map (3.), spectate their squadmates (4.) and talk with other undeployed squadmates by using the [B] hotkey.</span></p>
+    <figure class="shot wide"><img src="assets/img/pdf/p13_1.webp" loading="lazy" alt="Deployment menu"><figcaption>FIG 4-1 — Deployment Menu &mdash; (1) Squad/Role · (2) Spawn · (3) Tac Map · (4) Spectate</figcaption></figure>
+    <div class="two-col">
+      <div class="col-main">
+        <h3 class="sub">Squad and Role Selection</h3>
+        <p class="para"><span class="para-num">4-2</span><span class="para-body">On the left side of the Deployment Menu, players can select the squad and role they’ll assume for the match. These selections become locked once the staging period ends. Until then, players are free to adjust their loadouts or change roles. To maximize combat effectiveness, it’s recommended that players fill out existing squads rather than forming multiple small fireteams. Larger squads enable more assets and maintain greater staying power within the Area of Operations. Fireteams unlock sequentially, meaning each must be fully manned before the next becomes available.</span></p>
+      </div>
+      <div class="col-main">
+        <h3 class="sub">Spawn Selection</h3>
+        <p class="para"><span class="para-num">4-3</span><span class="para-body">On the bottom right of the Deployment Menu, players can select their possible spawn locations. These range from the Forward Operating Base, Leadership Reconstitution options, and team constructed objectives. Here you will also see the amount of lives you have remaining in a match, the respawn time you have to wait before spawning in, and any possible conditions preventing your ability to spawn.</span></p>
+        <figure class="shot"><img src="assets/img/pdf/p14_1.webp" loading="lazy" alt="Spawn selection"><figcaption>FIG 4-2</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-5" data-chapter="5">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">05</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 05 ———</div>
+      <h2 class="chapter-title">ROLE SELECTION</h2>
+      <div class="chapter-subtitle">The Squad Roster</div>
+    </div>
+    <div class="chapter-stamp">ROLES <span>10</span></div>
+  </header>
+  <div class="chapter-body">
+    <p class="para"><span class="para-num">5-1</span><span class="para-body">Icons displayed here are grey for readability. In-game they are color coded to specific fireteams.</span></p>
+    <div class="role-controls">
+      <div class="role-filter-label">FILTER ROSTER</div>
+      <div class="role-filters" role="tablist">
+        <button class="rfltr active" data-filter="all">ALL ROLES</button>
+        <button class="rfltr" data-filter="starter">RECOMMENDED FOR NEW PLAYERS</button>
+        <button class="rfltr" data-filter="leadership">LEADERSHIP</button>
+        <button class="rfltr" data-filter="weapons">WEAPONS</button>
+      </div>
+    </div>
+    <div class="role-grid" id="role-grid">
+      
+      <article class="role-card" data-role="SL" data-starter="false" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/sl.png" loading="lazy" alt="SL icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">SL</div>
+          <div class="role-name">SQUAD LEADER</div>
+        </div>
+        <div class="role-desc">The Squad Leader directs squad-level operations, coordinating movement, cohesion, communication, and fires. They maintain situational awareness through the B-TAK system, ensuring their squad operates effectively with the rest of the platoon.</div>
+        
+      </article>
+
+      <article class="role-card" data-role="FTL" data-starter="false" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/ftl.png" loading="lazy" alt="FTL icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">FTL</div>
+          <div class="role-name">FIRETEAM LEADER</div>
+        </div>
+        <div class="role-desc">The Fireteam Leader commands a small unit within the squad, directing movement, target acquisition, and tactical positioning. They coordinate suppressive fire and maintain fireteam cohesion during maneuvers and engagements.</div>
+        
+      </article>
+
+      <article class="role-card" data-role="GTL/HTL" data-starter="false" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/gtl.png" loading="lazy" alt="GTL/HTL icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">GTL/HTL</div>
+          <div class="role-name">GUN / HAT TEAM LEADER</div>
+        </div>
+        <div class="role-desc">Gun and HAT Team Leaders direct crew-served weapons, selecting positions and managing fire to maximize effect.</div>
+        
+      </article>
+
+      <article class="role-card starter" data-role="RFL" data-starter="true" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/rfl.png" loading="lazy" alt="RFL icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">RFL</div>
+          <div class="role-name">RIFLEMAN</div>
+        </div>
+        <div class="role-desc">Riflemen are tasked with engaging targets and maintaining security.</div>
+        <div class="role-tag">RECOMMENDED FOR NEW PLAYERS</div>
+      </article>
+
+      <article class="role-card starter" data-role="AR" data-starter="true" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/ar.png" loading="lazy" alt="AR icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">AR</div>
+          <div class="role-name">AUTOMATIC RIFLEMAN</div>
+        </div>
+        <div class="role-desc">The Automatic Rifleman provides sustained suppressive fire to shape engagements and support maneuver. They operate the squad&#x27;s light machine gun, apply suppression, and cover advances, enabling teammates to close with the enemy, reposition, or withdraw.</div>
+        <div class="role-tag">RECOMMENDED FOR NEW PLAYERS</div>
+      </article>
+
+      <article class="role-card" data-role="MED" data-starter="false" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/med.png" loading="lazy" alt="MED icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">MED</div>
+          <div class="role-name">MEDIC</div>
+        </div>
+        <div class="role-desc">The Medic is responsible for treating casualties and keeping their squad combat-effective. They stabilize wounded teammates and manage trauma under fire. Medics have access to special supplies like Blood Bags, Stimulants and Depressants.</div>
+        
+      </article>
+
+      <article class="role-card starter" data-role="GRN" data-starter="true" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/grn.png" loading="lazy" alt="GRN icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">GRN</div>
+          <div class="role-name">GRENADIER</div>
+        </div>
+        <div class="role-desc">The Grenadier provides indirect fire support for the squad, engaging enemies behind cover or in defilade and disrupting fortified positions. Equipped with a grenade launcher, they deliver explosive capabilities where direct fire is ineffective.</div>
+        <div class="role-tag">RECOMMENDED FOR NEW PLAYERS</div>
+      </article>
+
+      <article class="role-card" data-role="MG" data-starter="false" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/mg.png" loading="lazy" alt="MG icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">MG</div>
+          <div class="role-name">MACHINE GUNNER</div>
+        </div>
+        <div class="role-desc">Machine Gunners work with Gun Team Leaders or Assistant Gunners to deliver high-volume suppressive fire that dominates open ground, fixes enemy forces in place and allows friendly elements to maneuver effectively.</div>
+        
+      </article>
+
+      <article class="role-card" data-role="AT" data-starter="false" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/at.png" loading="lazy" alt="AT icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">AT</div>
+          <div class="role-name">ANTI-TANK GUNNER</div>
+        </div>
+        <div class="role-desc">The Anti-Tank Gunners provide the squad&#x27;s primary anti-armor and anti-fortification capability. Armed with a shoulder-fired launcher, they engage vehicles, fortified positions, and enemy concentrations.</div>
+        
+      </article>
+
+      <article class="role-card" data-role="HAT" data-starter="false" tabindex="0">
+        <div class="role-icon-wrap">
+          <img src="assets/img/roles/at.png" loading="lazy" alt="HAT icon">
+        </div>
+        <div class="role-meta">
+          <div class="role-code">HAT</div>
+          <div class="role-name">HEAVY ANTI-TANK GUNNER</div>
+        </div>
+        <div class="role-desc">The Heavy Anti-Tank Gunner operates the platoon&#x27;s crew-served, high-penetration weapons to defeat armored threats and hardened positions. They work with the HAT Team Leader to acquire targets and time shots to deliver decisive strikes with a wide range of munitions.</div>
+        
+      </article>
+    </div>
+    <p class="para"><span class="para-num">5-2</span><span class="para-body">As a new player, it’s recommended to start with a role that is simple and easy to manage. This helps beginners to focus on learning the fundamentals without overburdening themselves or their squad. Good starting roles include Rifleman, Grenadier, and Automatic Rifleman. These positions are straightforward to play while still offering useful capabilities such as indirect fire and suppressive support. If you’re looking for a slightly more specialized role, Gun Team Leaders, Anti-Tank Gunners, Machine Gunners and Medics introduce a few additional mechanics and responsibilities to learn. Leadership roles, such as Squad Leader or Fireteam Leader, should generally be reserved for players with more experience and familiarity with Bellum’s communication systems and tactical flow.</span></p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-6" data-chapter="6">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">06</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 06 ———</div>
+      <h2 class="chapter-title">CONTROLS</h2>
+      <div class="chapter-subtitle">Movement, Weapons &amp; Equipment</div>
+    </div>
+    <div class="chapter-stamp">PARA <span>6</span></div>
+  </header>
+  <div class="chapter-body">
+    <p class="para"><span class="para-num">6-1</span><span class="para-body">Movement in Bellum follows the standard control scheme familiar to most first-person shooters. [WASD] controls directional movement, [C] toggles crouch, and [Z] sets the player to a prone position. Additional standard movement options include leaning bound to [Q] and [E] as well as sprinting bound to [Left Shift]. Bellum also offers fine control over movement speed using the [Mouse Wheel]. Scrolling the [Mouse Wheel Up] increases movement speed, while scrolling the [Mouse Wheel Down] slows the player. This allows players to precisely manage pacing in response to their surroundings.</span></p>
+<p class="para"><span class="para-num">6-2</span><span class="para-body">As with most systems in Bellum, every choice carries trade-offs. Moving quickly provides greater mobility but increases weapon sway and movement noise, reducing accuracy and stealth. Moving slowly offers greater stability and quieter movement but limits responsiveness and maneuverability. Successful players learn to adjust speed dynamically, balancing control and concealment as the situation demands. The hotkey [CAPS] also allows players to instantly switch between their current move speed and the lowest movement speed, providing stability and decreasing their sound profile at a moments notice.</span></p>
+<p class="para"><span class="para-num">6-3</span><span class="para-body">In addition to managing speeds, players can also manage how high or low they wish to crouch. This is accessed via holding the [C] key simultaneously with scrolling the [Mouse Wheel Up/Down]. Variable crouch allows players to adjust their height to the obstacles around them to minimize their exposure. Keep in mind that in general stance like crouch and prone also affect the stability and recoil of most weapons. Crouch offers a smaller bonus to stability and recoil while prone enhances these boons further.</span></p>
+<p class="para"><span class="para-num">6-4</span><span class="para-body">Just like the movement controls, weapon controls in Bellum should feel familiar and intuitive. Standard hotkeys include [LMB] to fire, [RMB] to aim down sight, [R] to standard reload, [RR] to quick reload, [1] to change primary firemode, and [G] to equip grenades.</span></p>
+<p class="para"><span class="para-num">6-5</span><span class="para-body">Bellum does sport a few custom weapon controls including a Mag/Munition check action to see how many rounds you have left with [CTRL+R], a grenade radial selection menu with [HOLD G], high ready to avoid friendly flagging with [SPACEBAR], and an option to check your current fire mode with [CTRL+F].</span></p>
+<p class="para"><span class="para-num">6-6</span><span class="para-body">All players in Bellum also have access to a few universal equipment keybinds. Equip Item Controls -​ [1] Equip Primary Weapon -​ [2] Equip Secondary Weapon -​ [3] Equip Special Role-Specific Weapons (such as grenade launchers or rocket launchers) -​ [4] Equip Special Role-Specific Equipment (such as breaching devices or demolition charges) -​ [CTRL+T] Checks Remaining Inventory Item Counts (mags, grenades, etc) Communication Controls -​ [V] accesses your proximity communication transmitting your voice to all friendly players within a close range. This is the primary mode of communication between players whenever possible to avoid radio clutter. -​ [B] transmits to the player’s immediate squad channel and is available to every player. This is typically used to communicate across fireteams and to the Squad Leader, when the recipient is outside of proximity voice range. -​ [N] opens communication to the platoon leadership, including Squad Leaders AND Fireteam Leaders. This channel is used to share OPFOR sightings, friendly situation updates, and coordinate inter-squad maneuvers. Watch/B-TAK Controls -​ [TAB] brings the smart watch to the center of the screen for better visibility and enables the zoom function when combined with [Mouse Wheel Up/Down]. -​ [TAB+MWU/MWD] zooms the smart watch in and out as desired. -​ [M] opens the player&#x27;s B-TAK phone device. This device allows for squad management, texting capabilities, marking options, and interacts with other systems like helmet cams and drone feeds. All Keybinds Movement Keybinds Movement WASD Lean Left/Right Q/E Sprinting Shift Crouch C Toggle Run/Walk Capslock Variable Crouch C + Mouse Wheel Vault/Climb/Drop Hold Spacebar Variable Walk WASD + Mouse Wheel Prone Z Weapon Keybinds Fire Weapon LMB Aim Down Sight RMB Standard Reload R Mag/Munition Check CTRL + R Fast Reload Double Tap R Equip Grenade G Zeroing Up X+MWU Grenade Menu Hold G Zeroing Down X+MWD High Ready Spacebar Change Fire Mode 1 Check Fire Mode CTRL+ F Equipment Keybinds Proximity Voice Hold V Primary Weapon Squad Radio Hold B Secondary Weapon Command Radio Hold N Special Weapon Options Menu Escape Special Equipment Look at Watch Hold Tab Check Equipment CTRL+T Open B-TAK Map M Zoom Watch In/Out Tab + Mouse Wheel Medical Keybinds Medical Menu Hold H Apply Tourniquet LMB on Limb Apply Stimulant MWU Anywhere Apply Bandage RMB on Body Part Apply Depressant MWD Anywhere Apply Blood Bag MMB on Limb</span></p>
+    <div class="keybind-block">
+      <div class="keybind-head">
+        <h3 class="sub">All Keybinds</h3>
+        <div class="kb-search-wrap">
+          <input type="text" id="kb-search" class="kb-search" placeholder="search keybinds…" aria-label="Search keybinds" />
+          <div class="kb-search-hint"><kbd>/</kbd> to focus</div>
+        </div>
+      </div>
+      <table class="kb-table">
+        <tbody>
+<tr class="kb-group-row" data-group="MOVEMENT"><td colspan="2">MOVEMENT</td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="movement wasd"><td class="kb-action">Movement</td><td class="kb-key"><kbd>WASD</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="lean left / right q / e"><td class="kb-action">Lean Left / Right</td><td class="kb-key"><kbd>Q / E</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="sprint shift"><td class="kb-action">Sprint</td><td class="kb-key"><kbd>Shift</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="crouch c"><td class="kb-action">Crouch</td><td class="kb-key"><kbd>C</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="toggle run / walk capslock"><td class="kb-action">Toggle Run / Walk</td><td class="kb-key"><kbd>Capslock</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="variable crouch c + mouse wheel"><td class="kb-action">Variable Crouch</td><td class="kb-key"><kbd>C + Mouse Wheel</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="vault / climb / drop hold spacebar"><td class="kb-action">Vault / Climb / Drop</td><td class="kb-key"><kbd>Hold Spacebar</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="variable walk wasd + mouse wheel"><td class="kb-action">Variable Walk</td><td class="kb-key"><kbd>WASD + Mouse Wheel</kbd></td></tr>
+<tr class="kb-row" data-group="MOVEMENT" data-search="prone z"><td class="kb-action">Prone</td><td class="kb-key"><kbd>Z</kbd></td></tr>
+<tr class="kb-group-row" data-group="WEAPON"><td colspan="2">WEAPON</td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="fire weapon lmb"><td class="kb-action">Fire Weapon</td><td class="kb-key"><kbd>LMB</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="aim down sight rmb"><td class="kb-action">Aim Down Sight</td><td class="kb-key"><kbd>RMB</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="standard reload r"><td class="kb-action">Standard Reload</td><td class="kb-key"><kbd>R</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="mag / munition check ctrl + r"><td class="kb-action">Mag / Munition Check</td><td class="kb-key"><kbd>Ctrl + R</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="fast reload double-tap r"><td class="kb-action">Fast Reload</td><td class="kb-key"><kbd>Double-Tap R</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="equip grenade g"><td class="kb-action">Equip Grenade</td><td class="kb-key"><kbd>G</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="grenade menu hold g"><td class="kb-action">Grenade Menu</td><td class="kb-key"><kbd>Hold G</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="zeroing up x + mwu"><td class="kb-action">Zeroing Up</td><td class="kb-key"><kbd>X + MWU</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="zeroing down x + mwd"><td class="kb-action">Zeroing Down</td><td class="kb-key"><kbd>X + MWD</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="high ready spacebar"><td class="kb-action">High Ready</td><td class="kb-key"><kbd>Spacebar</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="change fire mode 1"><td class="kb-action">Change Fire Mode</td><td class="kb-key"><kbd>1</kbd></td></tr>
+<tr class="kb-row" data-group="WEAPON" data-search="check fire mode ctrl + f"><td class="kb-action">Check Fire Mode</td><td class="kb-key"><kbd>Ctrl + F</kbd></td></tr>
+<tr class="kb-group-row" data-group="EQUIPMENT"><td colspan="2">EQUIPMENT</td></tr>
+<tr class="kb-row" data-group="EQUIPMENT" data-search="primary weapon 1"><td class="kb-action">Primary Weapon</td><td class="kb-key"><kbd>1</kbd></td></tr>
+<tr class="kb-row" data-group="EQUIPMENT" data-search="secondary weapon 2"><td class="kb-action">Secondary Weapon</td><td class="kb-key"><kbd>2</kbd></td></tr>
+<tr class="kb-row" data-group="EQUIPMENT" data-search="special weapon 3"><td class="kb-action">Special Weapon</td><td class="kb-key"><kbd>3</kbd></td></tr>
+<tr class="kb-row" data-group="EQUIPMENT" data-search="special equipment 4"><td class="kb-action">Special Equipment</td><td class="kb-key"><kbd>4</kbd></td></tr>
+<tr class="kb-row" data-group="EQUIPMENT" data-search="check equipment ctrl + t"><td class="kb-action">Check Equipment</td><td class="kb-key"><kbd>Ctrl + T</kbd></td></tr>
+<tr class="kb-row" data-group="EQUIPMENT" data-search="options menu esc"><td class="kb-action">Options Menu</td><td class="kb-key"><kbd>Esc</kbd></td></tr>
+<tr class="kb-group-row" data-group="COMMUNICATION"><td colspan="2">COMMUNICATION</td></tr>
+<tr class="kb-row" data-group="COMMUNICATION" data-search="proximity voice hold v"><td class="kb-action">Proximity Voice</td><td class="kb-key"><kbd>Hold V</kbd></td></tr>
+<tr class="kb-row" data-group="COMMUNICATION" data-search="squad radio hold b"><td class="kb-action">Squad Radio</td><td class="kb-key"><kbd>Hold B</kbd></td></tr>
+<tr class="kb-row" data-group="COMMUNICATION" data-search="command radio hold n"><td class="kb-action">Command Radio</td><td class="kb-key"><kbd>Hold N</kbd></td></tr>
+<tr class="kb-group-row" data-group="WATCH / B-TAK"><td colspan="2">WATCH / B-TAK</td></tr>
+<tr class="kb-row" data-group="WATCH / B-TAK" data-search="look at watch hold tab"><td class="kb-action">Look at Watch</td><td class="kb-key"><kbd>Hold Tab</kbd></td></tr>
+<tr class="kb-row" data-group="WATCH / B-TAK" data-search="zoom watch in / out tab + mouse wheel"><td class="kb-action">Zoom Watch In / Out</td><td class="kb-key"><kbd>Tab + Mouse Wheel</kbd></td></tr>
+<tr class="kb-row" data-group="WATCH / B-TAK" data-search="open b-tak map m"><td class="kb-action">Open B-TAK Map</td><td class="kb-key"><kbd>M</kbd></td></tr>
+<tr class="kb-group-row" data-group="MEDICAL"><td colspan="2">MEDICAL</td></tr>
+<tr class="kb-row" data-group="MEDICAL" data-search="medical menu hold h"><td class="kb-action">Medical Menu</td><td class="kb-key"><kbd>Hold H</kbd></td></tr>
+<tr class="kb-row" data-group="MEDICAL" data-search="apply tourniquet lmb on limb"><td class="kb-action">Apply Tourniquet</td><td class="kb-key"><kbd>LMB on Limb</kbd></td></tr>
+<tr class="kb-row" data-group="MEDICAL" data-search="apply bandage rmb on body part"><td class="kb-action">Apply Bandage</td><td class="kb-key"><kbd>RMB on Body Part</kbd></td></tr>
+<tr class="kb-row" data-group="MEDICAL" data-search="apply stimulant mwu anywhere"><td class="kb-action">Apply Stimulant</td><td class="kb-key"><kbd>MWU Anywhere</kbd></td></tr>
+<tr class="kb-row" data-group="MEDICAL" data-search="apply depressant mwd anywhere"><td class="kb-action">Apply Depressant</td><td class="kb-key"><kbd>MWD Anywhere</kbd></td></tr>
+<tr class="kb-row" data-group="MEDICAL" data-search="apply blood bag mmb on limb"><td class="kb-action">Apply Blood Bag</td><td class="kb-key"><kbd>MMB on Limb</kbd></td></tr>
+
+        </tbody>
+      </table>
+      <div class="kb-empty" hidden>NO MATCHES — TRY ANOTHER QUERY</div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-7" data-chapter="7">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">07</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 07 ———</div>
+      <h2 class="chapter-title">WATCH &amp; B-TAK</h2>
+      <div class="chapter-subtitle">Diegetic Battlefield Awareness</div>
+    </div>
+    <div class="chapter-stamp">DEVICES <span>2</span></div>
+  </header>
+  <div class="chapter-body">
+    <div class="two-col">
+      <div class="col-main">
+        <h3 class="sub">Watch Functionality</h3>
+        <p class="para"><span class="para-num">7-1</span><span class="para-body">Every player in Bellum is equipped with a GPS watch that provides diegetic positional awareness within the Area of Operations. The watch displays the player’s immediate surroundings, serving as a vital tool for orientation and navigation during combat. By default, pressing [Tab] brings the watch to the center of the screen for improved visibility. While viewing, players can adjust their situational scope using [Mouse Wheel Up] and [Mouse Wheel Down] to zoom in or out as desired. Players can view the exact azimuth they are facing at the center of the watch display.</span></p>
+        <div class="device-frame watch">
+          <div class="device-label">GPS WATCH &mdash; OPNAV</div>
+          <img src="assets/img/pdf/p21_1.webp" loading="lazy" alt="GPS watch screen">
+          <div class="device-caption">[TAB] centers · [TAB+MWU/MWD] zooms</div>
+        </div>
+      </div>
+      <div class="col-main">
+        <h3 class="sub">B-TAK Functionality</h3>
+        <p class="para"><span class="para-num">7-2</span><span class="para-body">Each player in Bellum carries a mobile device equipped with B-TAK functionality, providing a digital extension of the unit’s battlefield awareness. The device is accessed using [M] by default. On the main B-TAK interface, players can view the status of their team’s win conditions (1.), their team’s roster (2.), and recent chat messages (3.). Players can access more dedicated map marking and chat interfaces by using the navigation menu on the bottom (4.).</span></p>
+        <p class="para"><span class="para-num">7-2</span><span class="para-body">Keep in mind that when viewing the B-TAK or your watch, only members of your own squad appear as individual triangular icons. External fireteams and squads are represented as unit-level boxes instead. This design is intentional, reinforcing fog of war and encouraging teamwork, communication, and deliberate decision-making.</span></p>
+        <div class="device-frame btak">
+          <div class="device-label">B-TAK &mdash; HANDHELD ATAK</div>
+          <img src="assets/img/pdf/p22_1.webp" loading="lazy" alt="B-TAK interface">
+          <div class="device-caption">[M] opens device · (1) win conditions · (2) roster · (3) chat · (4) nav</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-8" data-chapter="8">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">08</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 08 ———</div>
+      <h2 class="chapter-title">COMMUNICATION</h2>
+      <div class="chapter-subtitle">Local · Squad · Platoon</div>
+    </div>
+    <div class="chapter-stamp">NETS <span>3</span></div>
+  </header>
+  <div class="chapter-body">
+    <blockquote class="quote">
+      <span class="quote-mark">&ldquo;</span>The secret of war lies in the communications.<span class="quote-mark">&rdquo;</span>
+      <cite>— Napoleon Bonaparte</cite>
+    </blockquote>
+    <p class="para"><span class="para-num">8-1</span><span class="para-body">Bellum features three primary communication channels available to players. All players can communicate through Local Proximity and Squad channels, while Fireteam Leaders and Squad Leaders also gain access to the Platoon Net, enabling coordination across the entire element. Keep in mind that when players are unconscious they cannot speak at all, and that dead players can only communicate with other dead squadmates via the [B] hotkey.</span></p>
+    <div class="comm-stack">
+      <div class="comm-channel" data-channel="local">
+        <div class="comm-head"><span class="comm-key"><kbd>V</kbd></span><span class="comm-name">LOCAL PROXIMITY</span></div>
+        <div class="comm-wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="comm-body">Local Proximity voice is accessed via the [V] key and is directional, normalized, and limited to friendly players within range. Cross-team communication is not a feature in Bellum. Local voice serves as the primary means of coordination between nearby players, helping maintain clarity on Squad and Platoon Nets.</div>
+      </div>
+      <div class="comm-channel" data-channel="squad">
+        <div class="comm-head"><span class="comm-key"><kbd>B</kbd></span><span class="comm-name">SQUAD NET</span></div>
+        <div class="comm-wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="comm-body">The Squad channel is accessed via the [B] key and transmits to all members of the squad. It enables coordination of movement, contact reports, and fire support between fireteams under the direction of the Squad Leader. Players are encouraged to keep transmissions concise and mission-focused to maintain clarity and prevent radio congestion. It is important to note that while dead players cannot communicate with live players, the [B] hotkey transmits to other dead squadmates while the player is in the Deployment Menu.</div>
+      </div>
+      <div class="comm-channel" data-channel="platoon">
+        <div class="comm-head"><span class="comm-key"><kbd>N</kbd></span><span class="comm-name">PLATOON NET</span></div>
+        <div class="comm-wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="comm-body">The Platoon Net is accessed via the [N] key and is reserved for Fireteam Leaders and Squad Leaders. It serves as the command channel for coordination across the entire platoon and is used to relay orders, synchronize maneuvers, and share critical situational updates between squads. It is important to note that Fireteam Leaders are given access to this channel so they may communicate with other elements and update them if their Squad Leader is rendered unavailable.</div>
+      </div>
+    </div>
+    <h3 class="sub">Communication Etiquette</h3>
+    <p class="lede">Remember your <strong>ABCs</strong> &mdash; <em>Accurate · Brief · Clear</em>.</p>
+    <div class="three-d-card">
+      <div class="three-d-head">CONTACT REPORT &mdash; THREE D&apos;s</div>
+      <div class="three-d-grid">
+        <div><div class="three-d-num">D1</div><div class="three-d-label">DIRECTION</div><div class="three-d-eg">&ldquo;Contact South&rdquo;</div></div>
+        <div><div class="three-d-num">D2</div><div class="three-d-label">DISTANCE</div><div class="three-d-eg">&ldquo;300 meters&rdquo;</div></div>
+        <div><div class="three-d-num">D3</div><div class="three-d-label">DESCRIPTION</div><div class="three-d-eg">&ldquo;3 infantry, left to right&rdquo;</div></div>
+      </div>
+      <div class="three-d-foot">&ldquo;Contact south, 300 meters, three infantry moving left to right.&rdquo;</div>
+    </div>
+    <div class="proword-grid">
+      <div class="proword"><kbd>ROGER / CHECK</kbd><span>message received</span></div>
+      <div class="proword"><kbd>COPY</kbd><span>information copied</span></div>
+      <div class="proword"><kbd>WILCO</kbd><span>will comply</span></div>
+      <div class="proword"><kbd>NEGATIVE</kbd><span>no</span></div>
+      <div class="proword"><kbd>AFFIRM</kbd><span>yes</span></div>
+      <div class="proword"><kbd>OVER</kbd><span>finished — expecting reply</span></div>
+      <div class="proword"><kbd>OUT</kbd><span>finished — no reply expected</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-9" data-chapter="9">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">09</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 09 ———</div>
+      <h2 class="chapter-title">MEDICAL SYSTEM</h2>
+      <div class="chapter-subtitle">Health States &amp; Treatment</div>
+    </div>
+    <div class="chapter-stamp">PARA <span>18</span></div>
+  </header>
+  <div class="chapter-body">
+    <h3 class="sub">Health System</h3>
+    <p class="para"><span class="para-num">9-1</span><span class="para-body">Players in Bellum possess a set blood volume, which represents their total health. The Health Menu can be accessed by holding the [H] key until the Medical Radial Menu appears. When looking at another player, holding [H] opens their medical interface (when prompted). Holding [H] without a target selected opens your own. The outer ring of the menu displays the target’s overall condition progressing from Green (Good Condition), to Red (Critical Condition), to Black (Grace State). You cannot open the Medical Radial Menu on players who are dead. Hovering the cursor over specific body panels provides detailed information about injuries, affected areas, and potential treatment/equipment options.</span></p>
+    <p class="para"><span class="para-num">9-2</span><span class="para-body">On screen visual effects are also used to communicate the player’s health status. Lower blood values cause screen desaturation, severe wounds cause additional blood effects, and pain intensifies on screen blur.</span></p>
+    <h3 class="sub">Health States &mdash; Interactive</h3>
+    <div class="health-flow">
+      <div class="hs-steps"><button class="hs-step" data-state="ambulatory" data-color="--ok"><span class="hs-num">01</span><span class="hs-label">AMBULATORY</span></button>
+<button class="hs-step" data-state="incapacitated" data-color="--warn"><span class="hs-num">02</span><span class="hs-label">INCAPACITATED</span></button>
+<button class="hs-step" data-state="unconscious" data-color="--warn"><span class="hs-num">03</span><span class="hs-label">UNCONSCIOUS</span></button>
+<button class="hs-step" data-state="grace" data-color="--rust"><span class="hs-num">04</span><span class="hs-label">GRACE STATE</span></button>
+<button class="hs-step" data-state="dead" data-color="--ink2"><span class="hs-num">05</span><span class="hs-label">DEAD</span></button></div>
+      <div class="hs-panels"><div class="hs-panel" data-panel="ambulatory"><h4>AMBULATORY</h4><p>Standard state. Full access to all role abilities, movement, and communication. Slow blood regeneration with no active wounds.</p></div>
+<div class="hs-panel" data-panel="incapacitated" hidden><h4>INCAPACITATED</h4><p>Ragdolled. Cannot move. Stripped of most abilities — but can still talk on local &amp; radio and check own health with [H].</p></div>
+<div class="hs-panel" data-panel="unconscious" hidden><h4>UNCONSCIOUS</h4><p>Helpless. No abilities, cannot look or speak. Solid black visual with occasional eye flicker. Chance to regain consciousness based on overall health.</p></div>
+<div class="hs-panel" data-panel="grace" hidden><h4>GRACE STATE</h4><p>Activates when blood reaches zero. Lasts 300 seconds. Player can be stabilized within this window. Cannot be affected by drugs. Vulnerable to additional injury.</p><div class="grace-timer"><div class="grace-bar"></div><div class="grace-text">300 SEC TO STABILIZE</div></div></div>
+<div class="hs-panel" data-panel="dead" hidden><h4>DEAD</h4><p>Grace timer expired. Lose a life. Sent to the deployment screen to select a new spawn location.</p></div></div>
+    </div>
+    <h3 class="sub">Medical Equipment</h3>
+    <div class="med-grid">
+      <article class="med-card">
+        <div class="med-icon" aria-hidden="true">T</div>
+        <h4>TOURNIQUETS</h4>
+        <p>Immediately staunch all bleeding from a limb. Apply with <kbd>LMB on Limb</kbd>. Convert to bandages as situation allows &mdash; long use raises pain &amp; unconsciousness risk.</p>
+      </article>
+      <article class="med-card">
+        <div class="med-icon" aria-hidden="true">B</div>
+        <h4>BANDAGES</h4>
+        <p>Permanent wound treatment. <strong>3 sec per wound</strong>, max 10 wounds per body part. Apply with <kbd>RMB on Wound</kbd>.</p>
+      </article>
+      <article class="med-card medic-only">
+        <div class="med-icon" aria-hidden="true">D</div>
+        <h4>DEPRESSANTS <span class="med-tag">MEDIC</span></h4>
+        <p>Temporarily improve blood condition &amp; reduce pain for <strong>2 minutes</strong>. Apply with <kbd>MWD</kbd> while in radial menu.</p>
+      </article>
+      <article class="med-card medic-only">
+        <div class="med-icon" aria-hidden="true">S</div>
+        <h4>STIMULANTS <span class="med-tag">MEDIC</span></h4>
+        <p>Wake patients from the Unconscious state. Apply with <kbd>MWU</kbd> while in radial menu.</p>
+      </article>
+      <article class="med-card medic-only">
+        <div class="med-icon" aria-hidden="true">+</div>
+        <h4>BLOOD BAGS <span class="med-tag">MEDIC</span></h4>
+        <p>Heal-over-time transfusion. Apply with <kbd>MMB on Limb</kbd>. Won't flow through tourniqueted limbs. Multiple bags can run simultaneously.</p>
+      </article>
+    </div>
+    <h3 class="sub">Treatment Checklists &mdash; Interactive</h3>
+    <div class="checklist-tabs">
+      <button class="cl-tab active" data-cl="basic">BASIC AID</button>
+      <button class="cl-tab" data-cl="medic">MEDIC</button>
+    </div>
+    <ol class="checklist" data-cl="basic">
+      <li>Ensure you are out of immediate danger.</li>
+      <li>Check if the patient is treatable (not dead).</li>
+      <li>Is the patient incapacitated? <em>Yes — ask about wounds &amp; pain. No — go to 4.</em></li>
+      <li>Is the patient bleeding? <em>Yes — treat in order of severity: tourniquets, then bandages.</em></li>
+      <li>Did the patient lose a lot of blood? <em>Yes — call for a Medic for blood bags.</em></li>
+      <li>Is the patient awake? <em>Yes — done. No — return to step 3.</em></li>
+    </ol>
+    <ol class="checklist" data-cl="medic" hidden>
+      <li>Ensure you are out of immediate danger.</li>
+      <li>Check if the patient is treatable (not dead).</li>
+      <li>Is the patient incapacitated? <em>Optional: depressant to make ambulatory.</em></li>
+      <li>Is the patient bleeding? <em>Treat in severity order: tourniquets, then bandages.</em></li>
+      <li>Lost a lot of blood? <em>Administer blood bags to limbs.</em></li>
+      <li>Awake? <em>Yes — done. No — return to step 3. Optional: stimulant to wake.</em></li>
+    </ol>
+  </div>
+</section>
+
+<section class="chapter" id="ch-10" data-chapter="10">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">10</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 10 ———</div>
+      <h2 class="chapter-title">SPAWN SYSTEM</h2>
+      <div class="chapter-subtitle">Lives, FOB &amp; Reconstitution</div>
+    </div>
+    <div class="chapter-stamp">PARA <span>5</span></div>
+  </header>
+  <div class="chapter-body">
+    <div class="lives-card">
+      <div class="lives-row"><div class="lives-faction">CONVENTIONAL FORCES</div><div class="lives-pips">●●●</div><div class="lives-count">3 LIVES</div></div>
+      <div class="lives-row"><div class="lives-faction">UNCONVENTIONAL FORCES</div><div class="lives-pips">●●●●</div><div class="lives-count">4 LIVES</div></div>
+    </div>
+    <p class="para"><span class="para-num">10-1</span><span class="para-body">Player lives in Bellum are limited based on faction type and role selection. Conventional Factions receive 3 lives, while Unconventional Factions receive 4. Additionally, once a specific role has exhausted all of its allotted lives based on the faction’s limitations, that role becomes unavailable for the remainder of the round.</span></p>
+<p class="para"><span class="para-num">10-2</span><span class="para-body">This system promotes personal accountability and team-oriented decision-making. It encourages players to value survival, coordinate effectively, and assist wounded teammates whenever possible. It also supports more aggressive playstyles for Unconventional Forces. A life is expended each time a player dies, though deaths at the Forward Operating Base (FOB) do not consume one.</span></p>
+<p class="para"><span class="para-num">10-3</span><span class="para-body">The Forward Operating Base (FOB) serves as the main base spawn for all factions and is established automatically at the start of each match. The FOB should be viewed primarily as the team’s initial staging area, located well outside the Area of Operations. It is also the back up spawn location should an element be wiped from the AO.</span></p>
+<p class="para"><span class="para-num">10-4</span><span class="para-body">Squads in Bellum rely on the Reconstitution mechanic to respawn teammates directly in the field. This ability is available to both Squad Leaders and Fireteam Leaders. To Reconstitute, the leader must have at least one ambulatory squadmate nearby and must not be in contact with the enemy. ●​ Squad Leaders can reconstitute their entire squad. ●​ Fireteam Leaders can reconstitute their fireteam and the Squad Leader.</span></p>
+<p class="para"><span class="para-num">10-5</span><span class="para-body">The Troops-In-Contact system reinforces squad cohesion, encourages elements to break contact, and ensures that leadership remains critical to maintaining combat effectiveness on the ground. Leadership may not perform Reconstitution while any of the following apply: ●​ Engaged by the enemy or actively engaging the enemy. ●​ Actively wounded.</span></p>
+    <div class="callout warn">
+      <div class="callout-label">TIC — TROOPS IN CONTACT</div>
+      <p>Leadership <strong>may not perform Reconstitution</strong> while:</p>
+      <ul>
+        <li>Engaged by, or actively engaging, the enemy</li>
+        <li>Actively wounded</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-11" data-chapter="11">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">11</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 11 ———</div>
+      <h2 class="chapter-title">HOW TO PLAY ATTRITION</h2>
+      <div class="chapter-subtitle">Find · Fix · Finish</div>
+    </div>
+    <div class="chapter-stamp">DOCTRINE <span>FFF</span></div>
+  </header>
+  <div class="chapter-body">
+    <blockquote class="quote">
+      <span class="quote-mark">&ldquo;</span>Find, Fix, Finish.<span class="quote-mark">&rdquo;</span>
+    </blockquote>
+    <p class="para"><span class="para-num">11-1</span><span class="para-body">Attrition is Bellum’s foundational game mode, built to distill platoon-scale warfare down to its core elements: small-unit tactics and inter-squad coordination. Rather than capturing points or completing timed objectives, teams in Attrition battle to exhaust the opposing force’s Manpower reserves through decisive engagements across the Area of Operation (AO). Every kill, maneuver, and tactical decision directly impacts a team’s ability to maintain combat effectiveness. Attrition creates the space for players to focus on squad and game fundamentals without the distraction of complex objectives.</span></p>
+<p class="para"><span class="para-num">11-2</span><span class="para-body">The Area of Operation (AO) is the designated play space for all game modes in Bellum and is denoted by a purple circle. It defines where scoring occurs and establishes the primary engagement zone for the match. In Attrition, teams gain Influence, a sole scoring resource, by maintaining a significant numerical advantage within the Area of Operation. Influence is also weighted more heavily for players who are closer to the center of the AO, forcing teams to fight over that terrain. If a team maintains this advantage long enough to reach 100% Influence, they win the match. However, this outcome is rare, as both sides are usually locked in a numerical stalemate until a decisive engagement shifts the balance. Designer’s note: Influence primarily serves as a mercy mechanic, ensuring that if one team is decisively or repeatedly pushed out of the AO, the match concludes swiftly. It also compels teams to contest the central area of AO, as pursuing engagements outside or edges of the AO risks defeat via Influence.</span></p>
+<p class="para"><span class="para-num">11-3</span><span class="para-body">Most games of Attrition are not ended by reaching the Influence cap, but by the depletion of enemy Manpower. Each faction is allocated a total Manpower reserve, determined by both its faction type and the number of players on the team. Conventional Forces are given 3 lives per player, while Unconventional Factions receive 4. When a faction’s total Manpower is reduced to 40% of its total reserve, they are considered combat ineffective, triggering the QRF Phase and ending the match.</span></p>
+<p class="para"><span class="para-num">11-4</span><span class="para-body">The Quick Reaction Force (QRF) Phase serves as the transitional stage between a team achieving a victory condition and the formal conclusion of an Attrition match. Its purpose is to create a natural and immersive end-state to the battle rather than an abrupt cutoff, allowing both sides to experience the final moments of combat as a cohesive narrative event.</span></p>
+<p class="para"><span class="para-num">11-5</span><span class="para-body">During this phase, the defeated team is given a brief window to regroup and exfiltrate the Area of Operation, while the victorious force is tasked with pursuing and destroying any remaining opposition. During the QRF Phase a watch and B-TAK notification is sent to all users: ROUT means you were victorious and to continue to press the advantage while EXFIL means your element was defeated and to exfiltrate the AO.</span></p>
+<p class="para"><span class="para-num">11-5</span><span class="para-body">In future iterations, as Bellum’s progression systems evolve, the QRF Phase will gain additional significance factoring in remaining Manpower, casualties, and exfil success to affect post-match rewards and potentially campaign outcomes. This ensures that every life spent or saved carries weight, making the closing moments of battle as meaningful as the first engagement. Designer’s note: The current QRF phase is extremely WIP and will be dramatically expanded on with time.</span></p>
+    <div class="screenshot-grid">
+      <figure class="shot"><img src="assets/img/pdf/p33_1.webp" loading="lazy" alt="Area of Operation"><figcaption>FIG 11-1 — Area of Operation</figcaption></figure>
+      <figure class="shot"><img src="assets/img/pdf/p34_1.webp" loading="lazy" alt="QRF notification"><figcaption>FIG 11-2 — QRF Phase Notification</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-12" data-chapter="12">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">12</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 12 ———</div>
+      <h2 class="chapter-title">HOW TO PLAY EXPLOITATION</h2>
+      <div class="chapter-subtitle">Caches &amp; Counter-Caches</div>
+    </div>
+    <div class="chapter-stamp">SIDES <span>2</span></div>
+  </header>
+  <div class="chapter-body">
+    <p class="para"><span class="para-num">12-1</span><span class="para-body">Exploitation is Bellum’s second game mode built around conventional raids, intelligence gathering, and asymmetric pressure over time. Just like Attrition, the win conditions for Exploitation are either the depletion of enemy manpower reserves, or the generation of Influence to 100%.</span></p>
+<p class="para"><span class="para-num">12-2</span><span class="para-body">In this mode, Insurgent forces are tasked with establishing and protecting caches throughout the Area of Operation. These caches are placed by Irregular squad and platoon leadership and may be hidden anywhere within the AO, provided each one is positioned at least 200 meters apart from any other cache. Irregular forces have until the AO “closes”, and the purple circle fills, to place down their caches. Their placement matters greatly, because each cache generates Influence based on how much of its area effectively covers the AO without overlapping the area of another cache. The more efficiently these caches are spread across the battlespace, the more Influence the irregular force can accumulate. If left undiscovered and undisturbed for too long, that steady Influence generation will eventually end the match in their favor.</span></p>
+<p class="para"><span class="para-num">12-3</span><span class="para-body">For Conventional forces, Exploitation is about hunting down and dismantling that hidden network before it reaches a tipping point. They do not begin with exact knowledge of cache locations and must instead build that picture through battlefield action. By killing, capturing, and searching OPFOR personnel, conventional troops gather intelligence that helps narrow down where enemy caches may be hidden. From there, they must use coordination, deduction, and aggressive action to locate and destroy the caches before irregular Influence becomes overwhelming. Conventional forces can destroy these caches with either explosive charges carried by squad leadership, or with the use of rockets. After the destruction of 2 caches, or if there are no caches left in the AO, Conventional forces win.</span></p>
+<p class="para"><span class="para-num">12-4</span><span class="para-body">The result is a mode that pits concealment and territorial shaping against reconnaissance and targeted elimination, forcing both sides to think beyond simple firefights. Irregular forces are rewarded for smart placement, deception, hit and run tactics, and ambushes, while Conventional forces must methodically turn combat success into actionable intelligence and decisive strikes.</span></p>
+    <div class="screenshot-grid">
+      <figure class="shot"><img src="assets/img/pdf/p35_1.webp" loading="lazy" alt="Cache placement"><figcaption>FIG 12-1 — Cache Placement</figcaption></figure>
+      <figure class="shot"><img src="assets/img/pdf/p36_1.webp" loading="lazy" alt="Counter-cache operations"><figcaption>FIG 12-2 — Counter-Cache Ops</figcaption></figure>
+    </div>
+    <div class="mode-compare">
+      <div class="mode-col">
+        <h4>ATTRITION</h4>
+        <ul><li>Symmetric force-on-force</li><li>Win by depleting enemy manpower</li><li>Hold the AO center for influence</li></ul>
+      </div>
+      <div class="mode-col">
+        <h4>EXPLOITATION</h4>
+        <ul><li>Asymmetric — caches vs counter-cache</li><li>Win by destroying caches OR generating influence</li><li>Intel-driven hunt cycle</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch-13" data-chapter="13">
+  <header class="chapter-head">
+    <div class="chapter-num">CH<span class="chapter-num-big">13</span></div>
+    <div class="chapter-title-block">
+      <div class="chapter-eyebrow">— CHAPTER 13 ———</div>
+      <h2 class="chapter-title">GENERAL TIPS</h2>
+      <div class="chapter-subtitle">Doctrine &amp; Faction Playstyles</div>
+    </div>
+    <div class="chapter-stamp">FACTIONS <span>3</span></div>
+  </header>
+  <div class="chapter-body">
+    <div class="tips-grid">
+      <div class="tip"><div class="tip-num">01</div><h4>WORK TOGETHER</h4><p>Bellum is built on coordination. Individual skill matters, but the strength of a platoon comes from how effectively its elements support one another. Fireteams should move and fight as unified groups rather than as lone riflemen chasing kills, and squads should communicate and cross-support within the platoon. This becomes especially critical in the respawn and reconstitution system, where losing your entire squad at once is severely punishing. Every player has a responsibility to keep the element alive and combat effective, and maintaining your leadership is essential to preserving respawn capability in the AO. When your team functions as a single, cohesive unit rather than isolated individuals, you become far more resilient and significantly more dangerous.</p></div>
+      <div class="tip"><div class="tip-num">02</div><h4>PAY ATTENTION</h4><p>Situational awareness is survival. The Area of Operations is dynamic and threats can come from any direction. Small mistakes in positioning like floating in the open, exposing a flank, or advancing without reconnaissance can turn a promising engagement into a sudden ambush. Constantly scan your surroundings, listen for movement or gunfire, and use terrain to your advantage. Even when stationary, maintain a security posture and think about where the enemy could be. Vigilance keeps you alive, and disciplined positioning keeps your squad from being overrun.</p></div>
+      <div class="tip"><div class="tip-num">03</div><h4>COMMUNICATE EFFECTIVELY</h4><p>Communication is what keeps a squad organized and effective. Call out what you see, where you are, and what you need, but keep it clear and to the point. You don’t need to narrate everything, just provide information that the rest of the team can act on. Let your medic know the severity of your injuries so they can plan treatment. Let your Squad Leader know your status and what you’re observing. Always confirm friendly positions before engaging to avoid accidental fratricide. In Bellum, clear communication reduces confusion, prevents unnecessary losses, and keeps the squad working as one.</p></div>
+      <div class="tip"><div class="tip-num">04</div><h4>BREAK CONTACT</h4><p>Bellum is one of the few tactical shooters where breaking contact is often a necessary and deliberate decision. The Reconstitution system makes survival a shared responsibility. A squad’s ability to return to the fight depends on at least part of its leadership remaining alive. A total squad wipe removes that capability entirely, placing immense importance on timely withdrawals and the preservation of command. Knowing when to disengage, pull back to cover, break line of sight, and regrouping under leadership is just as vital as knowing when to press the assault. Every member must maintain situational awareness, reading the flow of firefights. In Bellum, a disciplined retreat is a tactical choice that keeps your squad in the fight and prevents a full redeployment back to the Forward Operating Base.</p></div>
+    </div>
+    <h3 class="sub">Faction Playstyles &mdash; Interactive</h3>
+    <div class="fac-tabs" role="tablist"><button class="fac-tab active" data-fac="rangers">RANGER REGIMENT</button>
+<button class="fac-tab" data-fac="satyr">SATYR PMC</button>
+<button class="fac-tab" data-fac="alzalaam">AL-ZALAAM</button></div>
+    <div class="fac-panels">
+      <div class="fac-panel active" data-panel="rangers">
+        <div class="fac-art" style="background-image:url('assets/img/keyart/rangers.webp')"></div>
+        <div class="fac-meta">
+          <div class="fac-row"><span>ORIGIN</span><strong>U.S. ARMY</strong></div>
+          <div class="fac-row"><span>FORCE TYPE</span><strong>CONVENTIONAL</strong></div>
+          <div class="fac-row"><span>LIVES / OP</span><strong>3</strong></div>
+          <div class="fac-row"><span>DOCTRINE</span><strong>Find · Fix · Finish</strong></div>
+        </div>
+        <div class="fac-summary"><h4>SUMMARY</h4><p>The U.S. Army&#x27;s premier light infantry — exceptional firepower, robust medical capabilities, body armor. A Ranger platoon consists of three Rifle Squads and one Weapons Squad with medium machine guns and heavy anti-tank systems. Excels when squads communicate, synchronize fires, and execute deliberate assaults.</p></div>
+        <div class="fac-playstyle"><h4>PLAYSTYLE</h4><p>Maintain tight coordination between squads. Ensure mutual support across the platoon to avoid being overrun. Deploy the Weapons Squad cohesively as overwatch — or attach gun teams individually to Rifle Squads to enhance their firepower. Balance overwhelming firepower with the cohesion that defines the Regiment.</p></div>
+      </div>
+
+      <div class="fac-panel" data-panel="satyr">
+        <div class="fac-art" style="background-image:url('assets/img/keyart/satyr.webp')"></div>
+        <div class="fac-meta">
+          <div class="fac-row"><span>ORIGIN</span><strong>RUSSIAN-FUNDED</strong></div>
+          <div class="fac-row"><span>FORCE TYPE</span><strong>CONVENTIONAL</strong></div>
+          <div class="fac-row"><span>LIVES / OP</span><strong>3</strong></div>
+          <div class="fac-row"><span>DOCTRINE</span><strong>Initiative · Aggression · Adaptation</strong></div>
+        </div>
+        <div class="fac-summary"><h4>SUMMARY</h4><p>Ex-special operations veterans, contractors, and opportunists. Pragmatic and unrestrained. Looser standards, high autonomy, results over regulation. Four line squads organized into assault and support fireteams. Flexible command culture that rewards initiative and aggression.</p></div>
+        <div class="fac-playstyle"><h4>PLAYSTYLE</h4><p>Mobility, aggression, and rapid exploitation of enemy weaknesses. Each squad carries enough firepower to suppress, maneuver, and eliminate without external support. Seize the initiative — exploit speed and superior squad-level firepower to outmaneuver heavier forces, striking before they can reorganize.</p></div>
+      </div>
+
+      <div class="fac-panel" data-panel="alzalaam">
+        <div class="fac-art" style="background-image:url('assets/img/keyart/alzalaam.webp')"></div>
+        <div class="fac-meta">
+          <div class="fac-row"><span>ORIGIN</span><strong>REGIONAL GUERRILLA</strong></div>
+          <div class="fac-row"><span>FORCE TYPE</span><strong>UNCONVENTIONAL</strong></div>
+          <div class="fac-row"><span>LIVES / OP</span><strong>4</strong></div>
+          <div class="fac-row"><span>DOCTRINE</span><strong>See first · Decide first · Strike first</strong></div>
+        </div>
+        <div class="fac-summary"><h4>SUMMARY</h4><p>Tribal militias, warlords, and ideological cells under a loose banner of resistance. Decentralized, deeply embedded in local population, intimate knowledge of terrain. Lightly equipped with captured, improvised, and black-market weaponry. Compensate through numbers, speed, and asymmetric warfare.</p></div>
+        <div class="fac-playstyle"><h4>PLAYSTYLE</h4><p>Patience, positioning, and controlled aggression. Disperse elements to reduce detection. Establish small observation posts overlooking likely avenues of approach. When an isolated enemy is confirmed, swarm it with overwhelming numerical superiority. Make every small element appear larger than it is — employ deception and timing to amplify your presence.</p></div>
+      </div></div>
+  </div>
+</section>
+    <footer class="end">
+      <div class="end-rule"></div>
+      <div class="end-mark">
+        <img src="assets/img/brand/wordmark-w.png" alt="Bellum">
+      </div>
+      <div class="end-text">
+        <div>END OF DOCUMENT</div>
+        <div class="end-meta">FIELD MANUAL FM&ndash;01 &middot; v1.00 &middot; 08 APR 2026</div>
+        <div class="end-meta">Created for the video game Bellum by Astarte Industries.</div>
+      </div>
+      <div class="end-rule"></div>
+    </footer>
+  </main>
+</div>
+
+<aside class="help-panel" id="help-panel" hidden>
+  <div class="help-inner">
+    <div class="help-head">— KEYBOARD SHORTCUTS ———</div>
+    <dl class="help-list">
+      <dt><kbd>J</kbd> / <kbd>↓</kbd></dt><dd>Next chapter</dd>
+      <dt><kbd>K</kbd> / <kbd>↑</kbd></dt><dd>Previous chapter</dd>
+      <dt><kbd>/</kbd></dt><dd>Focus keybind search</dd>
+      <dt><kbd>P</kbd></dt><dd>Toggle paper mode</dd>
+      <dt><kbd>?</kbd></dt><dd>Toggle this help</dd>
+      <dt><kbd>Esc</kbd></dt><dd>Close this help</dd>
+    </dl>
+    <button class="help-close" id="help-close">CLOSE</button>
+  </div>
+</aside>
+
+<div class="classification bottom">
+  <span class="cls-bar"></span>
+  <span class="cls-text">RESTRICTED &mdash; TRAINING USE ONLY &mdash; ASTARTE INDUSTRIES</span>
+  <span class="cls-bar"></span>
+</div>
+
+<script src="assets/js/bellum.js"></script>
+</body>
+</html>

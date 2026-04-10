@@ -1,0 +1,479 @@
+{
+  "chapters": [
+    {
+      "num": 1,
+      "title": "INTRODUCTION",
+      "subtitle": "What is Bellum?",
+      "pages": [
+        6
+      ],
+      "keyart": "hero-sunset.webp",
+      "paragraphs": [
+        {
+          "id": "1-1",
+          "text": "Bellum is a tactical first-person shooter that places a strong emphasis on communication and player-driven teamwork. Set amid a fictional near-future conflict across Africa, it places players in the midst of intense operations between conventional and unconventional light infantry forces. Featuring factions such as the American Ranger Regiment, the Russian SATYR PMC, and the al-Zalaam guerrilla forces, Bellum offers players a range of distinct combat styles and engagement tempos."
+        },
+        {
+          "id": "1-2",
+          "text": "Unlike arcade-style shooters, Bellum does not reward reflex alone. It encourages positioning, teamwork, and coordination. Every decision carries weight, from how you maneuver and engage the enemy to how you approach each firefight as part of a team. Bellum is designed to provide the freedom and fidelity for players to apply authentic tactics, while preserving depth and complexity across game systems. The goal is to emphasize realism not as an obstacle, but as an opportunity for creativity and skill expression."
+        },
+        {
+          "id": "1-3",
+          "text": "Players entering Bellum for the first time should expect a challenging learning curve. Situations can be fast-paced, communication channels might seem overwhelming, and identifying friend from foe takes practice. The battlefield is intentionally complex and players must rely on coordination and communication to make effective decisions. Every playable role serves a specific purpose with unique capabilities and responsibilities. Effective players focus on mastering both their role-specific capabilities and core soldiering skills, rather than relying on gamified mechanics."
+        },
+        {
+          "id": "1-4",
+          "text": "The fog of war is a constant presence within the area of operations, requiring players to maintain awareness and cohesion with friendly elements. Firefights can erupt with little warning, often overwhelming those who are unprepared or inattentive. Even as engagements unfold, players will often have difficulty identifying the precise source of incoming fire or visually see the enemy. This is part of Bellum’s authentic design. In these moments, the element’s formation and level of preparation will heavily influence the outcome. Teams that maintain spacing, positioning, and awareness are far more likely to regain control of the situation than those caught disorganized or exposed."
+        }
+      ],
+      "raw_body": "CHAPTER 1 \nIntroduction \n \nWhat is Bellum? \n \n1-1. Bellum is a tactical first-person shooter that places a strong emphasis on communication and \nplayer-driven teamwork. Set amid a fictional near-future conflict across Africa, it places players in the \nmidst of intense operations between conventional and unconventional light infantry forces. Featuring \nfactions such as the American Ranger Regiment, the Russian SATYR PMC, and the al-Zalaam \nguerrilla forces, Bellum offers players a range of distinct combat styles and engagement tempos.  \n \n1-2. Unlike arcade-style shooters, Bellum does not reward reflex alone. It encourages positioning, \nteamwork, and coordination. Every decision carries weight, from how you maneuver and engage the \nenemy to how you approach each firefight as part of a team. Bellum is designed to provide the \nfreedom and fidelity for players to apply authentic tactics, while preserving depth and complexity \nacross game systems. The goal is to emphasize realism not as an obstacle, but as an opportunity for \ncreativity and skill expression. \n \nWhat to Expect \n \n1-3. Players entering Bellum for the first time should expect a challenging learning curve. Situations \ncan be fast-paced, communication channels might seem overwhelming, and identifying friend from \nfoe takes practice. The battlefield is intentionally complex and players must rely on coordination and \ncommunication to make effective decisions. Every playable role serves a specific purpose with unique \ncapabilities and responsibilities. Effective players focus on mastering both their role-specific \ncapabilities and core soldiering skills, rather than relying on gamified mechanics. \n \n1-4. The fog of war is a constant presence within the area of operations, requiring players to maintain \nawareness and cohesion with friendly elements. Firefights can erupt with little warning, often \noverwhelming those who are unprepared or inattentive. Even as engagements unfold, players will \noften have difficulty identifying the precise source of incoming fire or visually see the enemy. This is \npart of Bellum’s authentic design. In these moments, the element’s formation and level of preparation \nwill heavily influence the outcome. Teams that maintain spacing, positioning, and awareness are far \nmore likely to regain control of the situation than those caught disorganized or exposed."
+    },
+    {
+      "num": 2,
+      "title": "ACCOUNT & INSTALLATION",
+      "subtitle": "The Astarte Launcher",
+      "pages": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "keyart": null,
+      "paragraphs": [
+        {
+          "id": "2-1",
+          "text": "After downloading and installing your launcher you will be prompted to create an account or login. Assuming you have never created an Astarte account before, simply click Create Account. You will be able to recover, change your password, email, and display name later. Game keys are sent to the email used when purchased. If you cannot find your game key, reach out to Astarte Support via email at support@astarte.industries or Discord https://discord.gg/playbellum."
+        },
+        {
+          "id": "2-2",
+          "text": "After successfully creating your account you will be directed to install Bellum. Here you can install Bellum (1), view the server browser (2), or edit your account (3). When installing Bellum please ensure to do so on your fastest drive possible, NVME SSD > Standard SSD > HDD, as drive speed can affect performance."
+        },
+        {
+          "id": "2-3",
+          "text": "Now that you have Bellum installed we highly recommend launching the game and visiting the settings menu. The Gameplay Settings section features many contextual UI elements that players can either enable or disable depending on their experience level. Bellum is designed to be played with as little HUD as possible for the most immersive experience. We highly recommend taking the time to tweak these settings to your liking."
+        },
+        {
+          "id": "2-4",
+          "text": "In the Video Settings section we recommend playing in Fullscreen mode for the best performance and to avoid using the Epic preset unless you have an extremely powerful computer. The next most impactful change to make in this settings page is to enable either TSR or DLSS in the upscaler settings. We have found that this significantly reduces the amount of ghosting players may experience. Please note that further improvements and work is still planned for optimization and visual fidelity."
+        },
+        {
+          "id": "2-5",
+          "text": "In the Audio Settings section, please ensure that the correct microphone is selected. Please note that VOIP in Bellum is normalized automatically by the game. Local voice volume is managed by this automatic normalization, meaning that there are indeed times where voices will be drowned out by the chaos of firefights. In this section you will also find additional squad and command radio settings to include volumes and ear panning."
+        }
+      ],
+      "raw_body": "CHAPTER 2 \nAccount Creation and Installation \n \nThe Astarte Launcher \nDownload the Launcher here: https://astarte.launcher.link/download \n \nAccount Creation \n \n2-1. After downloading and installing your launcher you will be prompted to create an account or \nlogin. Assuming you have never created an Astarte account before, simply click Create Account. \nYou will be able to recover, change your password, email, and display name later. Game keys are \nsent to the email used when purchased. If you cannot find your game key, reach out to Astarte \nSupport via email at support@astarte.industries or Discord https://discord.gg/playbellum.\nInstallation \n \n2-2. After successfully creating your account you will be directed to install Bellum. Here you can \ninstall Bellum (1), view the server browser (2), or edit your account (3).  \n \nWhen installing Bellum please ensure to do so on your fastest drive possible, NVME SSD > \nStandard SSD > HDD, as drive speed can affect performance.\nSettings \n \n2-3. Now that you have Bellum installed we highly recommend launching the game and visiting the \nsettings menu. The Gameplay Settings section features many contextual UI elements that players \ncan either enable or disable depending on their experience level. Bellum is designed to be played \nwith as little HUD as possible for the most immersive experience. We highly recommend taking the \ntime to tweak these settings to your liking.\n2-4. In the Video Settings section we recommend playing in Fullscreen mode for the best \nperformance and to avoid using the Epic preset unless you have an extremely powerful computer. \nThe next most impactful change to make in this settings page is to enable either TSR or DLSS in the \nupscaler settings. We have found that this significantly reduces the amount of ghosting players may \nexperience. Please note that further improvements and work is still planned for optimization and \nvisual fidelity. \n \n \n \n2-5. In the Audio Settings section, please ensure that the correct microphone is selected. Please \nnote that VOIP in Bellum is normalized automatically by the game. Local voice volume is managed \nby this automatic normalization, meaning that there are indeed times where voices will be drowned \nout by the chaos of firefights. In this section you will also find additional squad and command radio \nsettings to include volumes and ear panning."
+    },
+    {
+      "num": 3,
+      "title": "JOINING A SERVER",
+      "subtitle": "Server Browsers",
+      "pages": [
+        11,
+        12
+      ],
+      "keyart": null,
+      "paragraphs": [
+        {
+          "id": "3-1",
+          "text": "The Astarte Industries launcher allows players to join servers directly from the application. Simply select the server you wish to join and click Join Server Queue. Note that players can attempt to join 3 servers simultaneously, joining the first server with room. The game application will automatically launch and join the server."
+        },
+        {
+          "id": "3-2",
+          "text": "Players can also launch their game manually from the Game screen of the launcher and browse servers while in-game."
+        }
+      ],
+      "raw_body": "CHAPTER 3 \nJoining a Server \n \nLauncher Server Browser \n \n3-1. The Astarte Industries launcher allows players to join servers directly from the application. Simply \nselect the server you wish to join and click Join Server Queue. Note that players can attempt to join \n3 servers simultaneously, joining the first server with room. The game application will automatically \nlaunch and join the server.\nIn-Game Server Browser \n \n3-2. Players can also launch their game manually from the Game screen of the launcher and browse \nservers while in-game."
+    },
+    {
+      "num": 4,
+      "title": "THE DEPLOYMENT MENU",
+      "subtitle": "Squad, Role & Spawn Selection",
+      "pages": [
+        13,
+        14
+      ],
+      "keyart": null,
+      "paragraphs": [
+        {
+          "id": "4-1",
+          "text": "The Deployment Menu is where players select their squad/role (1.), and spawn location (2.). From this screen players can also see the current tactical map (3.), spectate their squadmates (4.) and talk with other undeployed squadmates by using the [B] hotkey."
+        },
+        {
+          "id": "4-2",
+          "text": "On the left side of the Deployment Menu, players can select the squad and role they’ll assume for the match. These selections become locked once the staging period ends. Until then, players are free to adjust their loadouts or change roles. To maximize combat effectiveness, it’s recommended that players fill out existing squads rather than forming multiple small fireteams. Larger squads enable more assets and maintain greater staying power within the Area of Operations. Fireteams unlock sequentially, meaning each must be fully manned before the next becomes available."
+        },
+        {
+          "id": "4-3",
+          "text": "On the bottom right of the Deployment Menu, players can select their possible spawn locations. These range from the Forward Operating Base, Leadership Reconstitution options, and team constructed objectives. Here you will also see the amount of lives you have remaining in a match, the respawn time you have to wait before spawning in, and any possible conditions preventing your ability to spawn."
+        }
+      ],
+      "raw_body": "CHAPTER 4 \nThe Deployment Menu \n \nAnatomy of the Deployment Menu \n \n4-1. The Deployment Menu is where players select their squad/role (1.), and spawn location (2.). \nFrom this screen players can also see the current tactical map (3.), spectate their squadmates (4.) \nand talk with other undeployed squadmates by using the [B] hotkey. \n \n \n \nSquad and Role Selection \n \n4-2. On the left side of the Deployment Menu, players can select the squad and role they’ll assume \nfor the match. These selections become locked once the staging period ends. Until then, players are \nfree to adjust their loadouts or change roles. To maximize combat effectiveness, it’s recommended \nthat players fill out existing squads rather than forming multiple small fireteams. Larger squads enable \nmore assets and maintain greater staying power within the Area of Operations. Fireteams unlock \nsequentially, meaning each must be fully manned before the next becomes available.\nSpawn Selection \n \n4-3. On the bottom right of the Deployment Menu, players can select their possible spawn locations. \nThese range from the Forward Operating Base, Leadership Reconstitution options, and team \nconstructed objectives. Here you will also see the amount of lives you have remaining in a match, the \nrespawn time you have to wait before spawning in, and any possible conditions preventing your ability \nto spawn."
+    },
+    {
+      "num": 5,
+      "title": "ROLE SELECTION",
+      "subtitle": "The Squad Roster",
+      "pages": [
+        15,
+        16
+      ],
+      "keyart": "roles.webp",
+      "paragraphs": [
+        {
+          "id": "5-1",
+          "text": "Icons displayed here are grey for readability. In-game they are color coded to specific fireteams."
+        },
+        {
+          "id": "5-2",
+          "text": "As a new player, it’s recommended to start with a role that is simple and easy to manage. This helps beginners to focus on learning the fundamentals without overburdening themselves or their squad. Good starting roles include Rifleman, Grenadier, and Automatic Rifleman. These positions are straightforward to play while still offering useful capabilities such as indirect fire and suppressive support. If you’re looking for a slightly more specialized role, Gun Team Leaders, Anti-Tank Gunners, Machine Gunners and Medics introduce a few additional mechanics and responsibilities to learn. Leadership roles, such as Squad Leader or Fireteam Leader, should generally be reserved for players with more experience and familiarity with Bellum’s communication systems and tactical flow."
+        }
+      ],
+      "raw_body": "CHAPTER 5 \nRole Selection \n \nSquad Role Iconography \n5-1. Icons displayed here are grey for readability. In-game they are color coded to specific fireteams. \n \nROLE \nICON \nDESCRIPTION \nSQUAD LEADER  \n(SL) \n \nThe Squad Leader directs squad-level operations, \ncoordinating movement, cohesion, communication, \nand fires. They maintain situational awareness \nthrough the B-TAK system, ensuring their squad \noperates effectively with the rest of the platoon. \nFIRETEAM LEADER \n(FTL) \n \nThe Fireteam Leader commands a small unit within \nthe squad, directing movement, target acquisition, and \ntactical positioning. They coordinate suppressive fire, \nand maintain fireteam cohesion during maneuvers \nand engagements. \nGUN/HAT TEAM \nLEADER \n(GTL/HTL) \n \nGun and HAT Team Leaders direct crew-served \nweapons, selecting positions and managing fire to \nmaximize effect.  \nRIFLEMAN  \n(RFL) \n \nRifleman are tasked with engaging targets and \nmaintaining security.  \nAUTOMATIC \nRIFLEMAN  \n(AR) \n \nThe Automatic Rifleman provides sustained \nsuppressive fire to shape engagements and support \nmaneuver. They operate the squad’s light machine \ngun, apply suppression, and cover advances, \nenabling teammates to close with the enemy, \nreposition, or withdraw.\nMEDIC  \n(MED) \n \nThe Medic is responsible for treating casualties and \nkeeping their squad combat-effective. They stabilize \nwounded teammates and manage trauma under fire. \nMedics have access to special supplies like Blood \nBags, Stimulants and Depressants. \nGRENADIER  \n(GRN) \n \nThe Grenadier provides indirect fire support for the \nsquad, engaging enemies behind cover or in defilade \nand disrupting fortified positions. Equipped with a \ngrenade launcher, they deliver explosive capabilities \nwhere direct fire is ineffective. \nMACHINE GUNNER \n(MG) \n \nMachine Gunners work with Gun Team Leaders or \nAssistant Gunners to deliver high-volume suppressive \nfire that dominates open ground, fixes enemy forces \nin place and allows friendly elements to maneuver \neffectively. \nANTI-TANK GUNNER  \n(AT) \n \nThe Anti-Tank Gunners provide the squad’s primary \nanti-armor and anti-fortification capability. Armed with \na shoulder-fired launcher, they engage vehicles, \nfortified positions, and enemy concentrations.  \nHEAVY ANTI-TANK \nGUNNER  \n(HAT) \n \nThe Heavy Anti-Tank Gunner operates the platoon’s \ncrew-served, high-penetration weapons to defeat \narmored threats and hardened positions. They work \nwith the HAT Team Leader to acquire targets, and \ntime shots to deliver decisive strikes with a wide range \nof munitions.  \n \nNew Player Role Selection \n \n5-2. As a new player, it’s recommended to start with a role that is simple and easy to manage. This \nhelps beginners to focus on learning the fundamentals without overburdening themselves or their \nsquad. Good starting roles include Rifleman, Grenadier, and Automatic Rifleman. These positions are \nstraightforward to play while still offering useful capabilities such as indirect fire and suppressive \nsupport. If you’re looking for a slightly more specialized role, Gun Team Leaders, Anti-Tank Gunners, \nMachine Gunners and Medics introduce a few additional mechanics and responsibilities to learn. \nLeadership roles, such as Squad Leader or Fireteam Leader, should generally be reserved for \nplayers with more experience and familiarity with Bellum’s communication systems and tactical flow."
+    },
+    {
+      "num": 6,
+      "title": "CONTROLS",
+      "subtitle": "Movement, Weapons & Equipment",
+      "pages": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "keyart": "controls.webp",
+      "paragraphs": [
+        {
+          "id": "6-1",
+          "text": "Movement in Bellum follows the standard control scheme familiar to most first-person shooters. [WASD] controls directional movement, [C] toggles crouch, and [Z] sets the player to a prone position. Additional standard movement options include leaning bound to [Q] and [E] as well as sprinting bound to [Left Shift]. Bellum also offers fine control over movement speed using the [Mouse Wheel]. Scrolling the [Mouse Wheel Up] increases movement speed, while scrolling the [Mouse Wheel Down] slows the player. This allows players to precisely manage pacing in response to their surroundings."
+        },
+        {
+          "id": "6-2",
+          "text": "As with most systems in Bellum, every choice carries trade-offs. Moving quickly provides greater mobility but increases weapon sway and movement noise, reducing accuracy and stealth. Moving slowly offers greater stability and quieter movement but limits responsiveness and maneuverability. Successful players learn to adjust speed dynamically, balancing control and concealment as the situation demands. The hotkey [CAPS] also allows players to instantly switch between their current move speed and the lowest movement speed, providing stability and decreasing their sound profile at a moments notice."
+        },
+        {
+          "id": "6-3",
+          "text": "In addition to managing speeds, players can also manage how high or low they wish to crouch. This is accessed via holding the [C] key simultaneously with scrolling the [Mouse Wheel Up/Down]. Variable crouch allows players to adjust their height to the obstacles around them to minimize their exposure. Keep in mind that in general stance like crouch and prone also affect the stability and recoil of most weapons. Crouch offers a smaller bonus to stability and recoil while prone enhances these boons further."
+        },
+        {
+          "id": "6-4",
+          "text": "Just like the movement controls, weapon controls in Bellum should feel familiar and intuitive. Standard hotkeys include [LMB] to fire, [RMB] to aim down sight, [R] to standard reload, [RR] to quick reload, [1] to change primary firemode, and [G] to equip grenades."
+        },
+        {
+          "id": "6-5",
+          "text": "Bellum does sport a few custom weapon controls including a Mag/Munition check action to see how many rounds you have left with [CTRL+R], a grenade radial selection menu with [HOLD G], high ready to avoid friendly flagging with [SPACEBAR], and an option to check your current fire mode with [CTRL+F]."
+        },
+        {
+          "id": "6-6",
+          "text": "All players in Bellum also have access to a few universal equipment keybinds. Equip Item Controls -​ [1] Equip Primary Weapon -​ [2] Equip Secondary Weapon -​ [3] Equip Special Role-Specific Weapons (such as grenade launchers or rocket launchers) -​ [4] Equip Special Role-Specific Equipment (such as breaching devices or demolition charges) -​ [CTRL+T] Checks Remaining Inventory Item Counts (mags, grenades, etc) Communication Controls -​ [V] accesses your proximity communication transmitting your voice to all friendly players within a close range. This is the primary mode of communication between players whenever possible to avoid radio clutter. -​ [B] transmits to the player’s immediate squad channel and is available to every player. This is typically used to communicate across fireteams and to the Squad Leader, when the recipient is outside of proximity voice range. -​ [N] opens communication to the platoon leadership, including Squad Leaders AND Fireteam Leaders. This channel is used to share OPFOR sightings, friendly situation updates, and coordinate inter-squad maneuvers. Watch/B-TAK Controls -​ [TAB] brings the smart watch to the center of the screen for better visibility and enables the zoom function when combined with [Mouse Wheel Up/Down]. -​ [TAB+MWU/MWD] zooms the smart watch in and out as desired. -​ [M] opens the player's B-TAK phone device. This device allows for squad management, texting capabilities, marking options, and interacts with other systems like helmet cams and drone feeds. All Keybinds Movement Keybinds Movement WASD Lean Left/Right Q/E Sprinting Shift Crouch C Toggle Run/Walk Capslock Variable Crouch C + Mouse Wheel Vault/Climb/Drop Hold Spacebar Variable Walk WASD + Mouse Wheel Prone Z Weapon Keybinds Fire Weapon LMB Aim Down Sight RMB Standard Reload R Mag/Munition Check CTRL + R Fast Reload Double Tap R Equip Grenade G Zeroing Up X+MWU Grenade Menu Hold G Zeroing Down X+MWD High Ready Spacebar Change Fire Mode 1 Check Fire Mode CTRL+ F Equipment Keybinds Proximity Voice Hold V Primary Weapon Squad Radio Hold B Secondary Weapon Command Radio Hold N Special Weapon Options Menu Escape Special Equipment Look at Watch Hold Tab Check Equipment CTRL+T Open B-TAK Map M Zoom Watch In/Out Tab + Mouse Wheel Medical Keybinds Medical Menu Hold H Apply Tourniquet LMB on Limb Apply Stimulant MWU Anywhere Apply Bandage RMB on Body Part Apply Depressant MWD Anywhere Apply Blood Bag MMB on Limb"
+        }
+      ],
+      "raw_body": "CHAPTER 6 \nControls \n \nMovement Controls \n \n6-1. Movement in Bellum follows the standard control scheme familiar to most first-person shooters. \n[WASD] controls directional movement, [C] toggles crouch, and [Z] sets the player to a prone \nposition. Additional standard movement options include leaning bound to [Q] and [E] as well as \nsprinting bound to [Left Shift]. Bellum also offers fine control over movement speed using the \n[Mouse Wheel]. Scrolling the [Mouse Wheel Up] increases movement speed, while scrolling the \n[Mouse Wheel Down] slows the player. This allows players to precisely manage pacing in response \nto their surroundings.  \n \n6-2. As with most systems in Bellum, every choice carries trade-offs. Moving quickly provides greater \nmobility but increases weapon sway and movement noise, reducing accuracy and stealth. Moving \nslowly offers greater stability and quieter movement but limits responsiveness and maneuverability. \nSuccessful players learn to adjust speed dynamically, balancing control and concealment as the \nsituation demands. The hotkey [CAPS] also allows players to instantly switch between their current \nmove speed and the lowest movement speed, providing stability and decreasing their sound profile at \na moments notice.  \n \n6-3. In addition to managing speeds, players can also manage how high or low they wish to crouch. \nThis is accessed via holding the [C] key simultaneously with scrolling the [Mouse Wheel Up/Down]. \nVariable crouch allows players to adjust their height to the obstacles around them to minimize their \nexposure. Keep in mind that in general stance like crouch and prone also affect the stability and recoil \nof most weapons. Crouch offers a smaller bonus to stability and recoil while prone enhances these \nboons further. \n \nWeapon Controls \n \n6-4. Just like the movement controls, weapon controls in Bellum should feel familiar and intuitive. \nStandard hotkeys include [LMB] to fire, [RMB] to aim down sight, [R] to standard reload, [RR] to \nquick reload, [1] to change primary firemode, and [G] to equip grenades. \n \n6-5. Bellum does sport a few custom weapon controls including a Mag/Munition check action to see \nhow many rounds you have left with [CTRL+R], a grenade radial selection menu with [HOLD G], high \nready to avoid friendly flagging with [SPACEBAR], and an option to check your current fire mode with \n[CTRL+F].\nEquipment Controls \n \n6-6. All players in Bellum also have access to a few universal equipment keybinds.  \n \nEquip Item Controls \n \n-​\n[1] Equip Primary Weapon \n-​\n[2] Equip Secondary Weapon \n-​\n[3] Equip Special Role-Specific Weapons (such as grenade launchers or rocket launchers) \n-​\n[4] Equip Special Role-Specific Equipment (such as breaching devices or demolition charges) \n-​\n[CTRL+T] Checks Remaining Inventory Item Counts (mags, grenades, etc) \n \nCommunication Controls \n \n-​\n[V] accesses your proximity communication transmitting your voice to all friendly players within \na close range. This is the primary mode of communication between players whenever possible \nto avoid radio clutter.  \n-​\n[B] transmits to the player’s immediate squad channel and is available to every player. This is \ntypically used to communicate across fireteams and to the Squad Leader, when the recipient is \noutside of proximity voice range. \n-​\n[N] opens communication to the platoon leadership, including Squad Leaders AND Fireteam \nLeaders. This channel is used to share OPFOR sightings, friendly situation updates, and \ncoordinate inter-squad maneuvers. \n \nWatch/B-TAK Controls \n \n-​\n[TAB] brings the smart watch to the center of the screen for better visibility and enables the \nzoom function when combined with [Mouse Wheel Up/Down]. \n-​\n[TAB+MWU/MWD] zooms the smart watch in and out as desired. \n-​\n[M] opens the player's B-TAK phone device. This device allows for squad management, \ntexting capabilities, marking options, and interacts with other systems like helmet cams and \ndrone feeds.\nAll Keybinds \n \nMovement Keybinds \n \nMovement \nWASD \n \nLean Left/Right \nQ/E \nSprinting \nShift \n \nCrouch \nC \nToggle Run/Walk \nCapslock \n \nVariable Crouch \nC + Mouse Wheel \nVault/Climb/Drop \nHold Spacebar \n \nVariable Walk  \nWASD + Mouse Wheel \n \n \n \nProne \nZ \n \nWeapon Keybinds \n \nFire Weapon \nLMB \n \nAim Down Sight \nRMB \nStandard Reload  \nR \n \nMag/Munition Check CTRL + R \nFast Reload \nDouble Tap R \n \nEquip Grenade \nG \nZeroing Up \nX+MWU \n \nGrenade Menu \nHold G \nZeroing Down \nX+MWD \n \nHigh Ready \nSpacebar \nChange Fire Mode 1 \n \nCheck Fire Mode \nCTRL+ F \n \n \nEquipment Keybinds \n \nProximity Voice \nHold V \n \nPrimary Weapon \nSquad Radio \nHold B \n \nSecondary Weapon \nCommand Radio \nHold N \n \nSpecial Weapon \nOptions Menu \nEscape \n \nSpecial Equipment \nLook at Watch \nHold Tab \n \nCheck Equipment \nCTRL+T \nOpen B-TAK Map \nM \n \nZoom Watch In/Out \nTab + Mouse Wheel\nMedical Keybinds \n \nMedical Menu \nHold H \n \nApply Tourniquet \nLMB on Limb \nApply Stimulant \nMWU Anywhere \n \nApply Bandage \nRMB on Body Part \nApply Depressant \nMWD Anywhere \n \nApply Blood Bag \nMMB on Limb"
+    },
+    {
+      "num": 7,
+      "title": "WATCH & B-TAK",
+      "subtitle": "Diegetic Battlefield Awareness",
+      "pages": [
+        21,
+        22
+      ],
+      "keyart": null,
+      "paragraphs": [
+        {
+          "id": "7-1",
+          "text": "Every player in Bellum is equipped with a GPS watch that provides diegetic positional awareness within the Area of Operations. The watch displays the player’s immediate surroundings, serving as a vital tool for orientation and navigation during combat. By default, pressing [Tab] brings the watch to the center of the screen for improved visibility. While viewing, players can adjust their situational scope using [Mouse Wheel Up] and [Mouse Wheel Down] to zoom in or out as desired. Players can view the exact azimuth they are facing at the center of the watch display."
+        },
+        {
+          "id": "7-2",
+          "text": "Each player in Bellum carries a mobile device equipped with B-TAK functionality, providing a digital extension of the unit’s battlefield awareness. The device is accessed using [M] by default. On the main B-TAK interface, players can view the status of their team’s win conditions (1.), their team’s roster (2.), and recent chat messages (3.). Players can access more dedicated map marking and chat interfaces by using the navigation menu on the bottom (4.)."
+        },
+        {
+          "id": "7-2",
+          "text": "Keep in mind that when viewing the B-TAK or your watch, only members of your own squad appear as individual triangular icons. External fireteams and squads are represented as unit-level boxes instead. This design is intentional, reinforcing fog of war and encouraging teamwork, communication, and deliberate decision-making."
+        }
+      ],
+      "raw_body": "CHAPTER 7 \nWatch and B-TAK Functionality \n \nWatch Functionality \n \n7-1. Every player in Bellum is equipped with a GPS watch that provides diegetic positional awareness \nwithin the Area of Operations. The watch displays the player’s immediate surroundings, serving as a \nvital tool for orientation and navigation during combat. By default, pressing [Tab] brings the watch to \nthe center of the screen for improved visibility. While viewing, players can adjust their situational \nscope using [Mouse Wheel Up] and [Mouse Wheel Down] to zoom in or out as desired. Players can \nview the exact azimuth they are facing at the center of the watch display.\nB-TAK Functionality \n \n7-2. Each player in Bellum carries a mobile device equipped with B-TAK functionality, providing a \ndigital extension of the unit’s battlefield awareness. The device is accessed using [M] by default. On \nthe main B-TAK interface, players can view the status of their team’s win conditions (1.), their team’s \nroster (2.), and recent chat messages (3.). Players can access more dedicated map marking and chat \ninterfaces by using the navigation menu on the bottom (4.).  \n \n \n \n7-2. Keep in mind that when viewing the B-TAK or your watch, only members of your own squad \nappear as individual triangular icons. External fireteams and squads are represented as unit-level \nboxes instead. This design is intentional, reinforcing fog of war and encouraging teamwork, \ncommunication, and deliberate decision-making."
+    },
+    {
+      "num": 8,
+      "title": "COMMUNICATION",
+      "subtitle": "Local · Squad · Platoon",
+      "pages": [
+        23,
+        24
+      ],
+      "keyart": "comms.webp",
+      "paragraphs": [
+        {
+          "id": "8-1",
+          "text": "Bellum features three primary communication channels available to players. All players can communicate through Local Proximity and Squad channels, while Fireteam Leaders and Squad Leaders also gain access to the Platoon Net, enabling coordination across the entire element. Keep in mind that when players are unconscious they cannot speak at all, and that dead players can only communicate with other dead squadmates via the [B] hotkey."
+        },
+        {
+          "id": "8-2",
+          "text": "Local Proximity voice is accessed via the [V] key and is directional, normalized, and limited to friendly players within range. Cross-team communication is not a feature in Bellum. Local voice serves as the primary means of coordination between nearby players, helping maintain clarity on Squad and Platoon Nets."
+        },
+        {
+          "id": "8-3",
+          "text": "The Squad channel is accessed via the [B] key and transmits to all members of the squad. It enables coordination of movement, contact reports, and fire support between fireteams under the direction of the Squad Leader. Players are encouraged to keep transmissions concise and mission-focused to maintain clarity and prevent radio congestion. It is important to note that while dead players cannot communicate with live players, the [B] hotkey transmits to other dead squadmates while the player is in the Deployment Menu."
+        },
+        {
+          "id": "8-4",
+          "text": "The Platoon Net is accessed via the [N] key and is reserved for Fireteam Leaders and Squad Leaders. It serves as the command channel for coordination across the entire platoon and is used to relay orders, synchronize maneuvers, and share critical situational updates between squads. It is important to note that Fireteam Leaders are given access to this channel so they may communicate with other elements and update them if their Squad Leader is rendered unavailable."
+        },
+        {
+          "id": "8-5",
+          "text": "Remember your ABCs and keep transmissions Accurate, Brief, and Clear. 1.​ Use the Correct Channel. a.​ Local Proximity: Close coordination and movement. b.​ Squad Channel: Tactical communication within your element. c.​ Platoon Net: Leadership and inter-squad communication only. 2.​ Communicate essential information only. a.​ Structure your Contact Reports by using the Three Ds, ​ Direction – Distance – Description i.​ “Contact South, 300 meters, three infantry moving left to right.” b.​ Avoid filler language, unnecessary chatter, and descriptors like “I”, “Me”, “My”. Use your name or role instead. 3.​ Maintain Radio Discipline a.​ Pause half a second before speaking to prevent clipping. b.​ Identify yourself when transmitting on both Squad and Platoon nets. i.​ “Alpha this is Bravo, shift fire, over”. ii.​ “One-One to One-Two, we are bounding, over.” c.​ Confirm receipt of transmissions whenever possible: i.​ “Roger/Check”, message received. ii.​ “Copy”, message received/information copied. iii.​ “Wilco”, short for “Will Comply”. iv.​ “Negative”, no. v.​ “Affirmative/Affirm”, yes. d.​ State the end of your transmissions whenever possible: i.​ “Over”, finished speaking, expecting a reply. ii.​ “Out”, finished speaking, not expecting a reply. e.​ Avoid stepping over active transmissions on the net."
+        }
+      ],
+      "raw_body": "CHAPTER 8 \nCommunication \n \n“The secret of war lies in the communications.\" \n-​\nNapoleon Bonaparte \n \nCommunication Channels \n \n8-1. Bellum features three primary communication channels available to players. All players can \ncommunicate through Local Proximity and Squad channels, while Fireteam Leaders and Squad \nLeaders also gain access to the Platoon Net, enabling coordination across the entire element. Keep \nin mind that when players are unconscious they cannot speak at all, and that dead players can only \ncommunicate with other dead squadmates via the [B] hotkey. \n \nLocal Proximity \n \n8-2. Local Proximity voice is accessed via the [V] key and is directional, normalized, and limited to \nfriendly players within range. Cross-team communication is not a feature in Bellum. Local voice \nserves as the primary means of coordination between nearby players, helping maintain clarity on \nSquad and Platoon Nets. \n \nSquad Net \n \n8-3. The Squad channel is accessed via the [B] key and transmits to all members of the squad. It \nenables coordination of movement, contact reports, and fire support between fireteams under the \ndirection of the Squad Leader. Players are encouraged to keep transmissions concise and \nmission-focused to maintain clarity and prevent radio congestion. It is important to note that while \ndead players cannot communicate with live players, the [B] hotkey transmits to other dead \nsquadmates while the player is in the Deployment Menu. \n \nPlatoon Net \n \n8-4. The Platoon Net is accessed via the [N] key and is reserved for Fireteam Leaders and Squad \nLeaders. It serves as the command channel for coordination across the entire platoon and is used to \nrelay orders, synchronize maneuvers, and share critical situational updates between squads. It is \nimportant to note that Fireteam Leaders are given access to this channel so they may communicate \nwith other elements and update them if their Squad Leader is rendered unavailable.\nCommunication Etiquette \n \n8-5. Remember your ABCs and keep transmissions Accurate, Brief, and Clear. \n \n1.​ Use the Correct Channel. \na.​ Local Proximity: Close coordination and movement. \nb.​ Squad Channel: Tactical communication within your element. \nc.​ Platoon Net: Leadership and inter-squad communication only. \n \n2.​ Communicate essential information only. \na.​ Structure your Contact Reports by using the Three Ds, ​\nDirection – Distance – Description \ni.​\n“Contact South, 300 meters, three infantry moving left to right.” \nb.​ Avoid filler language, unnecessary chatter, and descriptors like “I”, “Me”, “My”. Use your \nname or role instead. \n \n3.​ Maintain Radio Discipline \na.​ Pause half a second before speaking to prevent clipping. \nb.​ Identify yourself when transmitting on both Squad and Platoon nets. \ni.​\n“Alpha this is Bravo, shift fire, over”. \nii.​\n“One-One to One-Two, we are bounding, over.” \nc.​ Confirm receipt of transmissions whenever possible:  \ni.​\n“Roger/Check”, message received. \nii.​\n“Copy”, message received/information copied.  \niii.​\n“Wilco”, short for “Will Comply”. \niv.​\n“Negative”, no. \nv.​\n“Affirmative/Affirm”, yes. \nd.​ State the end of your transmissions whenever possible: \ni.​\n“Over”, finished speaking, expecting a reply. \nii.​\n“Out”, finished speaking, not expecting a reply. \ne.​ Avoid stepping over active transmissions on the net."
+    },
+    {
+      "num": 9,
+      "title": "MEDICAL SYSTEM",
+      "subtitle": "Health States & Treatment",
+      "pages": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "keyart": "medical.webp",
+      "paragraphs": [
+        {
+          "id": "9-1",
+          "text": "Players in Bellum possess a set blood volume, which represents their total health. The Health Menu can be accessed by holding the [H] key until the Medical Radial Menu appears. When looking at another player, holding [H] opens their medical interface (when prompted). Holding [H] without a target selected opens your own. The outer ring of the menu displays the target’s overall condition progressing from Green (Good Condition), to Red (Critical Condition), to Black (Grace State). You cannot open the Medical Radial Menu on players who are dead. Hovering the cursor over specific body panels provides detailed information about injuries, affected areas, and potential treatment/equipment options."
+        },
+        {
+          "id": "9-2",
+          "text": "On screen visual effects are also used to communicate the player’s health status. Lower blood values cause screen desaturation, severe wounds cause additional blood effects, and pain intensifies on screen blur."
+        },
+        {
+          "id": "9-3",
+          "text": "Ambulatory is the standard state of players in Bellum. In this state, the player has access to all of the actions and abilities assigned to their role including general actions like movement and communication. Players slowly regenerate blood while Ambulatory if they have no existing or active wounds. Players can tell they are actively bleeding via the Blood symbol on their Health menu. Players can ascertain the severity of their wounds via the color of the wound icon or via the intensity of onscreen visual effects. While wounded the border of the players screen will slowly accrue more and more bloody effects."
+        },
+        {
+          "id": "9-4",
+          "text": "When players lose a certain amount of blood they enter the Incapacitated state. In this state players are ragdolled, can no longer move, and are stripped of most abilities. However, incapacitated players can still communicate in local and on radio channels and observe their health status by using the [H] key. Players know they are incapacitated when they are ragdolled without player control."
+        },
+        {
+          "id": "9-5",
+          "text": "Players can enter the unconscious state through various means including: trauma to the head and overwhelming pain. While Unconscious, players are essentially helpless until they wake up. During this state players have no abilities and cannot look or speak. While Unconscious, players have a chance to regain consciousness based on their overall health condition. While unconscious the player has a solid black visual effect with occasional slight eye opening."
+        },
+        {
+          "id": "9-6",
+          "text": "The Grace State activates when a player’s blood volume reaches zero. This state lasts for 300 seconds, during which the player can still be stabilized and saved. Players in the Grace Period cannot be affected by drugs. If the player is not treated within this window, and does not regain positive blood flow, they will die when the timer expires."
+        },
+        {
+          "id": "9-7",
+          "text": "The purpose of the Grace State is to provide a brief opportunity for medical intervention in otherwise fatal situations. However, players in this state remain vulnerable and can sustain additional injuries. In some cases, the severity of wounds and trauma may exceed what can be treated within the 180-second window, rendering the casualty unsavable."
+        },
+        {
+          "id": "9-8",
+          "text": "Once a player’s Grace Period has run out, the player immediately dies, loses a life, and is sent to the deployment screen to select a new spawn location."
+        },
+        {
+          "id": "9-9",
+          "text": "Tourniquets are among the most critical medical tools in a player’s loadout as they immediately staunch all bleeding from an affected limb and can be applied as quickly, or faster, than a Bandage. To apply a Tourniquet, simply [Left Mouse Button] on the targeted limb while in the Radial Health Menu. This makes them ideal for controlling moderate to severe wounds that would otherwise take longer than ten seconds to pack and wrap."
+        },
+        {
+          "id": "9-10",
+          "text": "However, Tourniquets are a temporary solution and do not completely address wounds. Leaving them applied for extended periods increases pain and the likelihood of unconsciousness as a result of rising pain. Players should convert Tourniquets to packed Bandages as soon as the situation allows to completely remove wounds, remove the negative effects associated with certain wounds, and decrease pain."
+        },
+        {
+          "id": "9-11",
+          "text": "Bandages serve as the more permanent method of treating wounds. Each wound requires 3 seconds to properly pack and secure, with wounds stacking to a maximum of 10 per body part. To begin bandaging a wound, simply [Right Mouse Button] on the targeted wound while in the Radial Health Menu."
+        },
+        {
+          "id": "9-12",
+          "text": "Tourniquets should be applied first to immediately control bleeding and once the situation stabilizes and time permits, players should remove the tourniquet by bandaging the wound fully to restore the limb, remove negative wound effects, and prevent further blood loss."
+        },
+        {
+          "id": "9-13",
+          "text": "Depressants are carried exclusively by Medics and are used to temporarily improve blood conditions and reduce pain for 2 minutes. Once the effects wear off, the player will automatically assume the state associated with their immediate blood level. To administer Depressants, simply [Mouse Wheel Down] on the patient while in the Radial Health Menu. This treatment can be used to move a casualty, buy precious time, enable the patient to self-treat, or bring a teammate back into the fight during critical moments."
+        },
+        {
+          "id": "9-14",
+          "text": "Stimulants are another drug carried by Medics and are used to wake patients from the Unconscious state. To administer Stimulants, simply [Mouse Wheel Up] on the patient while in the Radial Health Menu."
+        },
+        {
+          "id": "9-15",
+          "text": "Blood Bags are carried by Medics and are simply used to transfuse a patient with more blood. This is a heal-over-time effect that slowly replenishes the patient's health. To administer a Blood Bag, simply [Middle Mouse Button] on a limb while in the Radial Health Menu."
+        },
+        {
+          "id": "9-16",
+          "text": "Keep in mind that Blood Bags only flow through limbs that do not have a tourniquet applied, and that active bleeding wounds will count negatively to the flow rate of the Blood Bag. Blood Bags are also removed if any new wounds are applied to the patient. Always ensure to stop or manage bleeding before a Blood Bag is administered. Blood Bags can be administered to multiple individual limbs simultaneously."
+        },
+        {
+          "id": "9-17",
+          "text": "For use by all roles. 1.​ Ensure you are out of immediate danger. 2.​ Check if the patient is treatable (not dead). 3.​ Is the patient incapacitated? a.​ Yes: Ask them if they have wounds / if they are in pain. b.​ No: Go to step 4. 4.​ Is the patient bleeding? a.​ Yes: In order of severity, treat the bleeds with Tourniquets, then Bandages. b.​ No: Skip this step. 5.​ Did the patient lose a lot of blood? a.​ Yes: Call for a Medic to push Blood Bags. b.​ No: Go to step 6. 6.​ Is the patient awake now? a.​ Yes: You’re done. b.​ No: Return to Step 3."
+        },
+        {
+          "id": "9-18",
+          "text": "For use by Medics. 1.​ Ensure you are out of immediate danger. 2.​ Check if the patient is treatable (not dead). 3.​ Is the patient incapacitated? a.​ Yes: Ask them if they have wounds / if they are in pain. b.​ No: Go to step 4. c.​ Optional: Apply Depressant to temporarily make the patient ambulatory. 4.​ Is the patient bleeding? a.​ Yes: In order of severity, treat the bleeds with Tourniquets, then Bandages. b.​ No: Skip this step. 5.​ Did the patient lose a lot of blood? a.​ Yes: Administer Blood Bags to limbs. b.​ No: Go to step 6. 6.​ Is the patient awake now? a.​ Yes: You’re done. b.​ No: Return to Step 3. c.​ Optional: Apply Stimulant to wake the patient from the unconcious state."
+        }
+      ],
+      "raw_body": "CHAPTER 9 \nMedical System \n \nHealth System \n \n9-1. Players in Bellum possess a set blood volume, which represents their total health. The Health \nMenu can be accessed by holding the [H] key until the Medical Radial Menu appears. When looking \nat another player, holding [H] opens their medical interface (when prompted). Holding [H] without a \ntarget selected opens your own. The outer ring of the menu displays the target’s overall condition \nprogressing from Green (Good Condition), to Red (Critical Condition), to Black (Grace State). You \ncannot open the Medical Radial Menu on players who are dead. Hovering the cursor over specific \nbody panels provides detailed information about injuries, affected areas, and potential \ntreatment/equipment options.  \n \n9-2. On screen visual effects are also used to communicate the player’s health status. Lower blood \nvalues cause screen desaturation, severe wounds cause additional blood effects, and pain intensifies \non screen blur.\nHealth States \n \nAmbulatory \n \n9-3. Ambulatory is the standard state of players in Bellum. In this state, the player has access to all of \nthe actions and abilities assigned to their role including general actions like movement and \ncommunication. Players slowly regenerate blood while Ambulatory if they have no existing or active \nwounds. Players can tell they are actively bleeding via the Blood symbol on their Health menu. \nPlayers can ascertain the severity of their wounds via the color of the wound icon or via the intensity \nof onscreen visual effects. While wounded the border of the players screen will slowly accrue more \nand more bloody effects. \n \n \n \nIncapacitated \n \n9-4. When players lose a certain amount of blood they enter the Incapacitated state. In this state \nplayers are ragdolled, can no longer move, and are stripped of most abilities. However, incapacitated \nplayers can still communicate in local and on radio channels and observe their health status by using \nthe [H] key. Players know they are incapacitated when they are ragdolled without player control.\nUnconscious \n \n9-5. Players can enter the unconscious state through various means including: trauma to the head \nand overwhelming pain. While Unconscious, players are essentially helpless until they wake up. \nDuring this state players have no abilities and cannot look or speak. While Unconscious, players have \na chance to regain consciousness based on their overall health condition. While unconscious the \nplayer has a solid black visual effect with occasional slight eye opening. \n \nThe Grace State \n \n9-6. The Grace State activates when a player’s blood volume reaches zero. This state lasts for 300 \nseconds, during which the player can still be stabilized and saved. Players in the Grace Period cannot \nbe affected by drugs. If the player is not treated within this window, and does not regain positive blood \nflow, they will die when the timer expires. \n \n9-7. The purpose of the Grace State is to provide a brief opportunity for medical intervention in \notherwise fatal situations. However, players in this state remain vulnerable and can sustain additional \ninjuries. In some cases, the severity of wounds and trauma may exceed what can be treated within \nthe 180-second window, rendering the casualty unsavable. \n \nDead \n \n9-8. Once a player’s Grace Period has run out, the player immediately dies, loses a life, and is sent to \nthe deployment screen to select a new spawn location. \n \nMedical Equipment \n \nTourniquets \n \n9-9. Tourniquets are among the most critical medical tools in a player’s loadout as they immediately \nstaunch all bleeding from an affected limb and can be applied as quickly, or faster, than a Bandage. \nTo apply a Tourniquet, simply [Left Mouse Button] on the targeted limb while in the Radial Health \nMenu. This makes them ideal for controlling moderate to severe wounds that would otherwise take \nlonger than ten seconds to pack and wrap. \n \n9-10. However, Tourniquets are a temporary solution and do not completely address wounds. Leaving \nthem applied for extended periods increases pain and the likelihood of unconsciousness as a result of \nrising pain. Players should convert Tourniquets to packed Bandages as soon as the situation allows \nto completely remove wounds, remove the negative effects associated with certain wounds, and \ndecrease pain.\nBandages \n \n9-11. Bandages serve as the more permanent method of treating wounds. Each wound requires 3 \nseconds to properly pack and secure, with wounds stacking to a maximum of 10 per body part. To \nbegin bandaging a wound, simply [Right Mouse Button] on the targeted wound while in the Radial \nHealth Menu. \n \n9-12. Tourniquets should be applied first to immediately control bleeding and once the situation \nstabilizes and time permits, players should remove the tourniquet by bandaging the wound fully to \nrestore the limb, remove negative wound effects, and prevent further blood loss. \n \nDepressants \n \n9-13. Depressants are carried exclusively by Medics and are used to temporarily improve blood \nconditions and reduce pain for 2 minutes. Once the effects wear off, the player will automatically \nassume the state associated with their immediate blood level. To administer Depressants, simply \n[Mouse Wheel Down] on the patient while in the Radial Health Menu. This treatment can be used to \nmove a casualty, buy precious time, enable the patient to self-treat, or bring a teammate back into the \nfight during critical moments. \n \nStimulants \n \n9-14. Stimulants are another drug carried by Medics and are used to wake patients from the \nUnconscious state. To administer Stimulants, simply [Mouse Wheel Up] on the patient while in the \nRadial Health Menu. \n \nBlood Bags \n \n9-15. Blood Bags are carried by Medics and are simply used to transfuse a patient with more blood. \nThis is a heal-over-time effect that slowly replenishes the patient's health. To administer a Blood Bag, \nsimply [Middle Mouse Button] on a limb while in the Radial Health Menu. \n \n9-16. Keep in mind that Blood Bags only flow through limbs that do not have a tourniquet applied, and \nthat active bleeding wounds will count negatively to the flow rate of the Blood Bag. Blood Bags are \nalso removed if any new wounds are applied to the patient. Always ensure to stop or manage \nbleeding before a Blood Bag is administered. Blood Bags can be administered to multiple individual \nlimbs simultaneously.\nBasic Aid Checklist \n \n9-17. For use by all roles. \n \n1.​ Ensure you are out of immediate danger. \n2.​ Check if the patient is treatable (not dead). \n3.​ Is the patient incapacitated? \na.​ Yes: Ask them if they have wounds / if they are in pain. \nb.​ No: Go to step 4. \n4.​ Is the patient bleeding? \na.​ Yes: In order of severity, treat the bleeds with Tourniquets, then Bandages.  \nb.​ No: Skip this step. \n5.​ Did the patient lose a lot of blood? \na.​ Yes: Call for a Medic to push Blood Bags. \nb.​ No: Go to step 6. \n6.​ Is the patient awake now? \na.​ Yes: You’re done. \nb.​ No: Return to Step 3. \n \nMedic Checklist \n \n9-18. For use by Medics. \n \n1.​ Ensure you are out of immediate danger. \n2.​ Check if the patient is treatable (not dead). \n3.​ Is the patient incapacitated? \na.​ Yes: Ask them if they have wounds / if they are in pain. \nb.​ No: Go to step 4. \nc.​ Optional: Apply Depressant to temporarily make the patient ambulatory. \n4.​ Is the patient bleeding? \na.​ Yes: In order of severity, treat the bleeds with Tourniquets, then Bandages.  \nb.​ No: Skip this step. \n5.​ Did the patient lose a lot of blood? \na.​ Yes: Administer Blood Bags to limbs. \nb.​ No: Go to step 6. \n6.​ Is the patient awake now? \na.​ Yes: You’re done. \nb.​ No: Return to Step 3. \nc.​ Optional: Apply Stimulant to wake the patient from the unconcious state."
+    },
+    {
+      "num": 10,
+      "title": "SPAWN SYSTEM",
+      "subtitle": "Lives, FOB & Reconstitution",
+      "pages": [
+        30,
+        31
+      ],
+      "keyart": null,
+      "paragraphs": [
+        {
+          "id": "10-1",
+          "text": "Player lives in Bellum are limited based on faction type and role selection. Conventional Factions receive 3 lives, while Unconventional Factions receive 4. Additionally, once a specific role has exhausted all of its allotted lives based on the faction’s limitations, that role becomes unavailable for the remainder of the round."
+        },
+        {
+          "id": "10-2",
+          "text": "This system promotes personal accountability and team-oriented decision-making. It encourages players to value survival, coordinate effectively, and assist wounded teammates whenever possible. It also supports more aggressive playstyles for Unconventional Forces. A life is expended each time a player dies, though deaths at the Forward Operating Base (FOB) do not consume one."
+        },
+        {
+          "id": "10-3",
+          "text": "The Forward Operating Base (FOB) serves as the main base spawn for all factions and is established automatically at the start of each match. The FOB should be viewed primarily as the team’s initial staging area, located well outside the Area of Operations. It is also the back up spawn location should an element be wiped from the AO."
+        },
+        {
+          "id": "10-4",
+          "text": "Squads in Bellum rely on the Reconstitution mechanic to respawn teammates directly in the field. This ability is available to both Squad Leaders and Fireteam Leaders. To Reconstitute, the leader must have at least one ambulatory squadmate nearby and must not be in contact with the enemy. ●​ Squad Leaders can reconstitute their entire squad. ●​ Fireteam Leaders can reconstitute their fireteam and the Squad Leader."
+        },
+        {
+          "id": "10-5",
+          "text": "The Troops-In-Contact system reinforces squad cohesion, encourages elements to break contact, and ensures that leadership remains critical to maintaining combat effectiveness on the ground. Leadership may not perform Reconstitution while any of the following apply: ●​ Engaged by the enemy or actively engaging the enemy. ●​ Actively wounded."
+        }
+      ],
+      "raw_body": "CHAPTER 10 \nSpawn System \n \nLimited Life System \n \n10-1. Player lives in Bellum are limited based on faction type and role selection. Conventional \nFactions receive 3 lives, while Unconventional Factions receive 4. Additionally, once a specific role \nhas exhausted all of its allotted lives based on the faction’s limitations, that role becomes unavailable \nfor the remainder of the round.  \n \n10-2. This system promotes personal accountability and team-oriented decision-making. It \nencourages players to value survival, coordinate effectively, and assist wounded teammates \nwhenever possible. It also supports more aggressive playstyles for Unconventional Forces. A life is \nexpended each time a player dies, though deaths at the Forward Operating Base (FOB) do not \nconsume one. \n \nForward Operating Base \n \n10-3. The Forward Operating Base (FOB) serves as the main base spawn for all factions and is \nestablished automatically at the start of each match. The FOB should be viewed primarily as the \nteam’s initial staging area, located well outside the Area of Operations. It is also the back up spawn \nlocation should an element be wiped from the AO. \n \nReconstitution \n \n10-4. Squads in Bellum rely on the Reconstitution mechanic to respawn teammates directly in the \nfield. This ability is available to both Squad Leaders and Fireteam Leaders. To Reconstitute, the \nleader must have at least one ambulatory squadmate nearby and must not be in contact with the \nenemy. \n \n●​ Squad Leaders can reconstitute their entire squad. \n \n●​ Fireteam Leaders can reconstitute their fireteam and the Squad Leader.\nTroops-In-Contact (TIC) Conditions \n \n10-5. The Troops-In-Contact system reinforces squad cohesion, encourages elements to break \ncontact, and ensures that leadership remains critical to maintaining combat effectiveness on the \nground. Leadership may not perform Reconstitution while any of the following apply: \n \n●​ Engaged by the enemy or actively engaging the enemy. \n \n●​ Actively wounded."
+    },
+    {
+      "num": 11,
+      "title": "HOW TO PLAY ATTRITION",
+      "subtitle": "Find · Fix · Finish",
+      "pages": [
+        32,
+        33,
+        34
+      ],
+      "keyart": "attrition.webp",
+      "paragraphs": [
+        {
+          "id": "11-1",
+          "text": "Attrition is Bellum’s foundational game mode, built to distill platoon-scale warfare down to its core elements: small-unit tactics and inter-squad coordination. Rather than capturing points or completing timed objectives, teams in Attrition battle to exhaust the opposing force’s Manpower reserves through decisive engagements across the Area of Operation (AO). Every kill, maneuver, and tactical decision directly impacts a team’s ability to maintain combat effectiveness. Attrition creates the space for players to focus on squad and game fundamentals without the distraction of complex objectives."
+        },
+        {
+          "id": "11-2",
+          "text": "The Area of Operation (AO) is the designated play space for all game modes in Bellum and is denoted by a purple circle. It defines where scoring occurs and establishes the primary engagement zone for the match. In Attrition, teams gain Influence, a sole scoring resource, by maintaining a significant numerical advantage within the Area of Operation. Influence is also weighted more heavily for players who are closer to the center of the AO, forcing teams to fight over that terrain. If a team maintains this advantage long enough to reach 100% Influence, they win the match. However, this outcome is rare, as both sides are usually locked in a numerical stalemate until a decisive engagement shifts the balance. Designer’s note: Influence primarily serves as a mercy mechanic, ensuring that if one team is decisively or repeatedly pushed out of the AO, the match concludes swiftly. It also compels teams to contest the central area of AO, as pursuing engagements outside or edges of the AO risks defeat via Influence."
+        },
+        {
+          "id": "11-3",
+          "text": "Most games of Attrition are not ended by reaching the Influence cap, but by the depletion of enemy Manpower. Each faction is allocated a total Manpower reserve, determined by both its faction type and the number of players on the team. Conventional Forces are given 3 lives per player, while Unconventional Factions receive 4. When a faction’s total Manpower is reduced to 40% of its total reserve, they are considered combat ineffective, triggering the QRF Phase and ending the match."
+        },
+        {
+          "id": "11-4",
+          "text": "The Quick Reaction Force (QRF) Phase serves as the transitional stage between a team achieving a victory condition and the formal conclusion of an Attrition match. Its purpose is to create a natural and immersive end-state to the battle rather than an abrupt cutoff, allowing both sides to experience the final moments of combat as a cohesive narrative event."
+        },
+        {
+          "id": "11-5",
+          "text": "During this phase, the defeated team is given a brief window to regroup and exfiltrate the Area of Operation, while the victorious force is tasked with pursuing and destroying any remaining opposition. During the QRF Phase a watch and B-TAK notification is sent to all users: ROUT means you were victorious and to continue to press the advantage while EXFIL means your element was defeated and to exfiltrate the AO."
+        },
+        {
+          "id": "11-5",
+          "text": "In future iterations, as Bellum’s progression systems evolve, the QRF Phase will gain additional significance factoring in remaining Manpower, casualties, and exfil success to affect post-match rewards and potentially campaign outcomes. This ensures that every life spent or saved carries weight, making the closing moments of battle as meaningful as the first engagement. Designer’s note: The current QRF phase is extremely WIP and will be dramatically expanded on with time."
+        }
+      ],
+      "raw_body": "CHAPTER 11 \nHow to Play Attrition \n \n“Find, Fix, Finish.” \n \nWhat is Attrition \n \n11-1. Attrition is Bellum’s foundational game mode, built to distill platoon-scale warfare down to its \ncore elements: small-unit tactics and inter-squad coordination. Rather than capturing points or \ncompleting timed objectives, teams in Attrition battle to exhaust the opposing force’s Manpower \nreserves through decisive engagements across the Area of Operation (AO). Every kill, maneuver, and \ntactical decision directly impacts a team’s ability to maintain combat effectiveness. Attrition creates \nthe space for players to focus on squad and game fundamentals without the distraction of complex \nobjectives.\nThe Area of Operation \n \n11-2. The Area of Operation (AO) is the designated play space for all game modes in Bellum and is \ndenoted by a purple circle. It defines where scoring occurs and establishes the primary engagement \nzone for the match. In Attrition, teams gain Influence, a sole scoring resource, by maintaining a \nsignificant numerical advantage within the Area of Operation. Influence is also weighted more heavily \nfor players who are closer to the center of the AO, forcing teams to fight over that terrain. If a team \nmaintains this advantage long enough to reach 100% Influence, they win the match. However, this \noutcome is rare, as both sides are usually locked in a numerical stalemate until a decisive \nengagement shifts the balance. \n \nDesigner’s note: Influence primarily serves as a mercy mechanic, ensuring that if one team is \ndecisively or repeatedly pushed out of the AO, the match concludes swiftly. It also compels teams to \ncontest the central area of AO, as pursuing engagements outside or edges of the AO risks defeat via \nInfluence. \n \n11-3. Most games of Attrition are not ended by reaching the Influence cap, but by the depletion of \nenemy Manpower. Each faction is allocated a total Manpower reserve, determined by both its faction \ntype and the number of players on the team. Conventional Forces are given 3 lives per player, while \nUnconventional Factions receive 4. When a faction’s total Manpower is reduced to 40% of its total \nreserve, they are considered combat ineffective, triggering the QRF Phase and ending the match.\nQuick Reaction Force (QRF) Phase \n \n11-4. The Quick Reaction Force (QRF) Phase serves as the transitional stage between a team \nachieving a victory condition and the formal conclusion of an Attrition match. Its purpose is to create a \nnatural and immersive end-state to the battle rather than an abrupt cutoff, allowing both sides to \nexperience the final moments of combat as a cohesive narrative event. \n \n11-5. During this phase, the defeated team is given a brief window to regroup and exfiltrate the Area \nof Operation, while the victorious force is tasked with pursuing and destroying any remaining \nopposition. During the QRF Phase a watch and B-TAK notification is sent to all users: ROUT means \nyou were victorious and to continue to press the advantage while EXFIL means your element was \ndefeated and to exfiltrate the AO.  \n \n11-5. In future iterations, as Bellum’s progression systems evolve, the QRF Phase will gain additional \nsignificance factoring in remaining Manpower, casualties, and exfil success to affect post-match \nrewards and potentially campaign outcomes. This ensures that every life spent or saved carries \nweight, making the closing moments of battle as meaningful as the first engagement. \n \nDesigner’s note: The current QRF phase is extremely WIP and will be dramatically expanded on with \ntime."
+    },
+    {
+      "num": 12,
+      "title": "HOW TO PLAY EXPLOITATION",
+      "subtitle": "Caches & Counter-Caches",
+      "pages": [
+        35,
+        36
+      ],
+      "keyart": "exploitation.webp",
+      "paragraphs": [
+        {
+          "id": "12-1",
+          "text": "Exploitation is Bellum’s second game mode built around conventional raids, intelligence gathering, and asymmetric pressure over time. Just like Attrition, the win conditions for Exploitation are either the depletion of enemy manpower reserves, or the generation of Influence to 100%."
+        },
+        {
+          "id": "12-2",
+          "text": "In this mode, Insurgent forces are tasked with establishing and protecting caches throughout the Area of Operation. These caches are placed by Irregular squad and platoon leadership and may be hidden anywhere within the AO, provided each one is positioned at least 200 meters apart from any other cache. Irregular forces have until the AO “closes”, and the purple circle fills, to place down their caches. Their placement matters greatly, because each cache generates Influence based on how much of its area effectively covers the AO without overlapping the area of another cache. The more efficiently these caches are spread across the battlespace, the more Influence the irregular force can accumulate. If left undiscovered and undisturbed for too long, that steady Influence generation will eventually end the match in their favor."
+        },
+        {
+          "id": "12-3",
+          "text": "For Conventional forces, Exploitation is about hunting down and dismantling that hidden network before it reaches a tipping point. They do not begin with exact knowledge of cache locations and must instead build that picture through battlefield action. By killing, capturing, and searching OPFOR personnel, conventional troops gather intelligence that helps narrow down where enemy caches may be hidden. From there, they must use coordination, deduction, and aggressive action to locate and destroy the caches before irregular Influence becomes overwhelming. Conventional forces can destroy these caches with either explosive charges carried by squad leadership, or with the use of rockets. After the destruction of 2 caches, or if there are no caches left in the AO, Conventional forces win."
+        },
+        {
+          "id": "12-4",
+          "text": "The result is a mode that pits concealment and territorial shaping against reconnaissance and targeted elimination, forcing both sides to think beyond simple firefights. Irregular forces are rewarded for smart placement, deception, hit and run tactics, and ambushes, while Conventional forces must methodically turn combat success into actionable intelligence and decisive strikes."
+        }
+      ],
+      "raw_body": "CHAPTER 12 \nHow to Play Exploitation \n​\nWhat is Exploitation \n \n12-1. Exploitation is Bellum’s second game mode built around conventional raids, intelligence \ngathering, and asymmetric pressure over time. Just like Attrition, the win conditions for Exploitation \nare either the depletion of enemy manpower reserves, or the generation of Influence to 100%. \n \n12-2. In this mode, Insurgent forces are tasked with establishing and protecting caches throughout \nthe Area of Operation. These caches are placed by Irregular squad and platoon leadership and may \nbe hidden anywhere within the AO, provided each one is positioned at least 200 meters apart from \nany other cache. Irregular forces have until the AO “closes”, and the purple circle fills, to place down \ntheir caches. Their placement matters greatly, because each cache generates Influence based on \nhow much of its area effectively covers the AO without overlapping the area of another cache. The \nmore efficiently these caches are spread across the battlespace, the more Influence the irregular \nforce can accumulate. If left undiscovered and undisturbed for too long, that steady Influence \ngeneration will eventually end the match in their favor.\n12-3. For Conventional forces, Exploitation is about hunting down and dismantling that hidden \nnetwork before it reaches a tipping point. They do not begin with exact knowledge of cache locations \nand must instead build that picture through battlefield action. By killing, capturing, and searching \nOPFOR personnel, conventional troops gather intelligence that helps narrow down where enemy \ncaches may be hidden. From there, they must use coordination, deduction, and aggressive action to \nlocate and destroy the caches before irregular Influence becomes overwhelming. Conventional forces \ncan destroy these caches with either explosive charges carried by squad leadership, or with the use \nof rockets. After the destruction of 2 caches, or if there are no caches left in the AO, Conventional \nforces win. \n \n \n \n12-4. The result is a mode that pits concealment and territorial shaping against reconnaissance and \ntargeted elimination, forcing both sides to think beyond simple firefights. Irregular forces are rewarded \nfor smart placement, deception, hit and run tactics, and ambushes, while Conventional forces must \nmethodically turn combat success into actionable intelligence and decisive strikes."
+    },
+    {
+      "num": 13,
+      "title": "GENERAL TIPS",
+      "subtitle": "Doctrine & Faction Playstyles",
+      "pages": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "keyart": null,
+      "paragraphs": [
+        {
+          "id": "13-1",
+          "text": "Bellum is built on coordination. Individual skill matters, but the strength of a platoon comes from how effectively its elements support one another. Fireteams should move and fight as unified groups rather than as lone riflemen chasing kills, and squads should communicate and cross-support within the platoon. This becomes especially critical in the respawn and reconstitution system, where losing your entire squad at once is severely punishing. Every player has a responsibility to keep the element alive and combat effective, and maintaining your leadership is essential to preserving respawn capability in the AO. When your team functions as a single, cohesive unit rather than isolated individuals, you become far more resilient and significantly more dangerous."
+        },
+        {
+          "id": "13-2",
+          "text": "Situational awareness is survival. The Area of Operations is dynamic and threats can come from any direction. Small mistakes in positioning like floating in the open, exposing a flank, or advancing without reconnaissance can turn a promising engagement into a sudden ambush. Constantly scan your surroundings, listen for movement or gunfire, and use terrain to your advantage. Even when stationary, maintain a security posture and think about where the enemy could be. Vigilance keeps you alive, and disciplined positioning keeps your squad from being overrun."
+        },
+        {
+          "id": "13-3",
+          "text": "Communication is what keeps a squad organized and effective. Call out what you see, where you are, and what you need, but keep it clear and to the point. You don’t need to narrate everything, just provide information that the rest of the team can act on. Let your medic know the severity of your injuries so they can plan treatment. Let your Squad Leader know your status and what you’re observing. Always confirm friendly positions before engaging to avoid accidental fratricide. In Bellum, clear communication reduces confusion, prevents unnecessary losses, and keeps the squad working as one."
+        },
+        {
+          "id": "13-4",
+          "text": "Bellum is one of the few tactical shooters where breaking contact is often a necessary and deliberate decision. The Reconstitution system makes survival a shared responsibility. A squad’s ability to return to the fight depends on at least part of its leadership remaining alive. A total squad wipe removes that capability entirely, placing immense importance on timely withdrawals and the preservation of command. Knowing when to disengage, pull back to cover, break line of sight, and regrouping under leadership is just as vital as knowing when to press the assault. Every member must maintain situational awareness, reading the flow of firefights. In Bellum, a disciplined retreat is a tactical choice that keeps your squad in the fight and prevents a full redeployment back to the Forward Operating Base."
+        },
+        {
+          "id": "13-4",
+          "text": "The Ranger Regiment is the U.S. Army’s premier light infantry force, equipped with exceptional firepower, robust medical capabilities, and body armor. A Ranger platoon consists of three Rifle Squads and one Weapons Squad, the latter wielding the platoon’s medium machine guns and heavy anti-tank systems. Each Rifle Squad fields two well-balanced fireteams capable of independent action or combined maneuver, giving the unit exceptional flexibility across all levels of combat. As a Conventional Force within Bellum, Rangers are allocated three lives per operation—underscoring both their value and the limited manpower of professional forces. The Ranger Regiment excels when squads communicate, synchronize fires, and execute deliberate assaults/maneuvers."
+        },
+        {
+          "id": "13-5",
+          "text": "While playing as the Rangers, maintain tight coordination between squads and ensure mutual support across the platoon to avoid being overrun by the more aggressive and unpredictable tactics of other factions. The Ranger Weapons Squad serves as a critical force multiplier, delivering substantial firepower through its medium machine guns and anti-tank systems—but it demands deliberate coordination to employ effectively. Platoons can deploy the Weapons Squad as a single, cohesive, overwatching element to support the platoon, or attach its gun teams individually to Rifle Squads to enhance their individual firepower and sustainment during engagements. Success lies in using this asset intelligently—balancing overwhelming firepower with the cohesion and communication that define the Ranger Regiment. SATYR PMC Playstyle​"
+        },
+        {
+          "id": "13-6",
+          "text": "SATYR PMC is a Russian-funded private military company operating in the gray space between corporate interest and state agenda. Composed of ex-special operations veterans, contractors, and opportunists chasing profit, SATYR embodies a pragmatic and unrestrained approach to warfare. Unlike the rigid structure of Conventional Forces, SATYR platoons operate with looser standards and high autonomy—valuing results over regulation. A SATYR platoon consists of 4 line squads organized into assault and support fireteams. In Bellum, SATYR represents a Conventional Force with a flexible command culture that rewards initiative and aggression. Players fielding SATYR units are granted three lives per operation. They excel in fluid, decentralized engagements where adaptive tactics, improvisation, and decisive aggression turn chaos into opportunity."
+        },
+        {
+          "id": "13-7",
+          "text": "When playing as SATYR, focus on mobility, aggression, and rapid exploitation of enemy weaknesses. Unlike other conventional military units, SATYR platoons are structured for self-sufficiency—each squad carries enough firepower to suppress, maneuver, and eliminate targets without relying on external support. Their extensive capability at the squad level allows them to adapt quickly and maintain momentum in fluid engagements. Success as SATYR comes from decisive action and battlefield awareness. Seize the initiative; exploit speed and superior squad-level firepower to outmaneuver heavier forces, striking before they can reorganize."
+        },
+        {
+          "id": "13-8",
+          "text": "The Al-Zalaam are a regional guerrilla movement forged through decades of conflict, foreign intervention, and internal strife. Operating across the fractured states of the African continent, Al-Zalaam fighters unite tribal militias, warlords, and ideological cells under a loose but enduring banner of resistance. Their decentralized organization is deeply embedded within the local population, granting them intimate knowledge of the terrain and the ability to mobilize vast numbers of fighters with little warning. As an Unconventional Force, Al-Zalaam players are granted five lives per operation and can maneuver into the Area of Operations during the staging phase—allowing them to seize key terrain and establish ambush positions before Conventional Forces infiltrate. Typical Al-Zalaam elements consist of lightly equipped fighters wielding a mix of captured, improvised, and black-market weaponry. Though they lack the advanced optics, body armor, and firepower of Conventional Forces, they compensate through sheer numbers and speed. Their strength lies in asymmetric warfare: ambushes, hit-and-run strikes, and rapid swarm assaults executed the moment an opportunity presents itself."
+        },
+        {
+          "id": "13-9",
+          "text": "When playing as Al-Zalaam, success comes from patience, positioning, and controlled aggression. Disperse your elements across the AO to reduce detection, maintain visual control of key terrain, and open multiple lanes of approach when aggressive opportunities present themselves. Establish small observation posts overlooking likely avenues of approach and feed their reports back to the platoon — these OPs are the backbone of your strategy: see first, decide first, strike first. When an isolated or distracted enemy element is confirmed, swarm it quickly with overwhelming numerical superiority, using speed and coordinated violence of action to collapse their position before they can react. Make every small element appear larger than it is — employ deception, terrain, and precise timing to amplify your presence and let assaulting teams envelop the enemy undetected."
+        }
+      ],
+      "raw_body": "CHAPTER 13 \nGeneral Tips \n \nWork Together \n \n13-1. Bellum is built on coordination. Individual skill matters, but the strength of a platoon comes from \nhow effectively its elements support one another. Fireteams should move and fight as unified groups \nrather than as lone riflemen chasing kills, and squads should communicate and cross-support within \nthe platoon. This becomes especially critical in the respawn and reconstitution system, where losing \nyour entire squad at once is severely punishing. Every player has a responsibility to keep the element \nalive and combat effective, and maintaining your leadership is essential to preserving respawn \ncapability in the AO. When your team functions as a single, cohesive unit rather than isolated \nindividuals, you become far more resilient and significantly more dangerous. \n \nPay Attention \n \n13-2. Situational awareness is survival. The Area of Operations is dynamic and threats can come \nfrom any direction. Small mistakes in positioning like floating in the open, exposing a flank, or \nadvancing without reconnaissance can turn a promising engagement into a sudden ambush. \nConstantly scan your surroundings, listen for movement or gunfire, and use terrain to your advantage. \nEven when stationary, maintain a security posture and think about where the enemy could be. \nVigilance keeps you alive, and disciplined positioning keeps your squad from being overrun. \n \nCommunicate Effectively \n \n13-3. Communication is what keeps a squad organized and effective. Call out what you see, where \nyou are, and what you need, but keep it clear and to the point. You don’t need to narrate everything, \njust provide information that the rest of the team can act on. Let your medic know the severity of your \ninjuries so they can plan treatment. Let your Squad Leader know your status and what you’re \nobserving. Always confirm friendly positions before engaging to avoid accidental fratricide. In Bellum, \nclear communication reduces confusion, prevents unnecessary losses, and keeps the squad working \nas one. \n \nBreak Contact \n \n13-4. Bellum is one of the few tactical shooters where breaking contact is often a necessary and \ndeliberate decision. The Reconstitution system makes survival a shared responsibility. A squad’s \nability to return to the fight depends on at least part of its leadership remaining alive. A total squad \nwipe removes that capability entirely, placing immense importance on timely withdrawals and the \npreservation of command. Knowing when to disengage, pull back to cover, break line of sight, and \nregrouping under leadership is just as vital as knowing when to press the assault. Every member\nmust maintain situational awareness, reading the flow of firefights. In Bellum, a disciplined retreat is a \ntactical choice that keeps your squad in the fight and prevents a full redeployment back to the \nForward Operating Base. \n \nRanger Playstyle \n \n13-4. The Ranger Regiment is the U.S. Army’s premier light infantry force, equipped with exceptional \nfirepower, robust medical capabilities, and body armor. A Ranger platoon consists of three Rifle \nSquads and one Weapons Squad, the latter wielding the platoon’s medium machine guns and heavy \nanti-tank systems. Each Rifle Squad fields two well-balanced fireteams capable of independent action \nor combined maneuver, giving the unit exceptional flexibility across all levels of combat. As a \nConventional Force within Bellum, Rangers are allocated three lives per operation—underscoring \nboth their value and the limited manpower of professional forces. The Ranger Regiment excels when \nsquads communicate, synchronize fires, and execute deliberate assaults/maneuvers. \n \n13-5. While playing as the Rangers, maintain tight coordination between squads and ensure mutual \nsupport across the platoon to avoid being overrun by the more aggressive and unpredictable tactics \nof other factions. The Ranger Weapons Squad serves as a critical force multiplier, delivering \nsubstantial firepower through its medium machine guns and anti-tank systems—but it demands \ndeliberate coordination to employ effectively. Platoons can deploy the Weapons Squad as a single, \ncohesive, overwatching element to support the platoon, or attach its gun teams individually to Rifle \nSquads to enhance their individual firepower and sustainment during engagements. Success lies in \nusing this asset intelligently—balancing overwhelming firepower with the cohesion and \ncommunication that define the Ranger Regiment.\nSATYR PMC Playstyle​\n \n13-6. SATYR PMC is a Russian-funded private military company operating in the gray space between \ncorporate interest and state agenda. Composed of ex-special operations veterans, contractors, and \nopportunists chasing profit, SATYR embodies a pragmatic and unrestrained approach to warfare. \nUnlike the rigid structure of Conventional Forces, SATYR platoons operate with looser standards and \nhigh autonomy—valuing results over regulation. A SATYR platoon consists of 4 line squads \norganized into assault and support fireteams. In Bellum, SATYR represents a Conventional Force \nwith a flexible command culture that rewards initiative and aggression. Players fielding SATYR units \nare granted three lives per operation. They excel in fluid, decentralized engagements where adaptive \ntactics, improvisation, and decisive aggression turn chaos into opportunity. \n \n13-7. When playing as SATYR, focus on mobility, aggression, and rapid exploitation of enemy \nweaknesses. Unlike other conventional military units, SATYR platoons are structured for \nself-sufficiency—each squad carries enough firepower to suppress, maneuver, and eliminate targets \nwithout relying on external support. Their extensive capability at the squad level allows them to adapt \nquickly and maintain momentum in fluid engagements. Success as SATYR comes from decisive \naction and battlefield awareness. Seize the initiative; exploit speed and superior squad-level firepower \nto outmaneuver heavier forces, striking before they can reorganize.\nal-Zalaam Playstyle \n \n13-8. The Al-Zalaam are a regional guerrilla movement forged through decades of conflict, foreign \nintervention, and internal strife. Operating across the fractured states of the African continent, \nAl-Zalaam fighters unite tribal militias, warlords, and ideological cells under a loose but enduring \nbanner of resistance. Their decentralized organization is deeply embedded within the local \npopulation, granting them intimate knowledge of the terrain and the ability to mobilize vast numbers of \nfighters with little warning. As an Unconventional Force, Al-Zalaam players are granted five lives per \noperation and can maneuver into the Area of Operations during the staging phase—allowing them to \nseize key terrain and establish ambush positions before Conventional Forces infiltrate. Typical \nAl-Zalaam elements consist of lightly equipped fighters wielding a mix of captured, improvised, and \nblack-market weaponry. Though they lack the advanced optics, body armor, and firepower of \nConventional Forces, they compensate through sheer numbers and speed. Their strength lies in \nasymmetric warfare: ambushes, hit-and-run strikes, and rapid swarm assaults executed the moment \nan opportunity presents itself. \n \n13-9. When playing as Al-Zalaam, success comes from patience, positioning, and controlled \naggression. Disperse your elements across the AO to reduce detection, maintain visual control of key \nterrain, and open multiple lanes of approach when aggressive opportunities present themselves. \nEstablish small observation posts overlooking likely avenues of approach and feed their reports back \nto the platoon — these OPs are the backbone of your strategy: see first, decide first, strike first. When \nan isolated or distracted enemy element is confirmed, swarm it quickly with overwhelming numerical \nsuperiority, using speed and coordinated violence of action to collapse their position before they can \nreact. Make every small element appear larger than it is — employ deception, terrain, and precise \ntiming to amplify your presence and let assaulting teams envelop the enemy undetected."
+    }
+  ],
+  "meta": {
+    "version": "v1.00",
+    "date": "2026-04-08",
+    "publisher": "Astarte Industries"
+  }
+}
